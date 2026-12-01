@@ -15,7 +15,7 @@
   "rows": 3621,
   "from": "2026-01-01",
   "to": "2026-04-08",
-  "mapped": 3215,
+  "mapped": 3213,
   "stocks": 3534,
   "untyped": 2,
   "transactions": [
@@ -20769,8 +20769,7 @@
       "late": true,
       "lo": 15001,
       "hi": 50000,
-      "cls": "stock",
-      "tk": "PCRX"
+      "cls": "stock"
     },
     {
       "no": 1619,
@@ -34319,8 +34318,7 @@
       "late": true,
       "lo": 1001,
       "hi": 15000,
-      "cls": "stock",
-      "tk": "ELMES"
+      "cls": "stock"
     },
     {
       "no": 2669,
