@@ -4086,5 +4086,202 @@
     "name": "Honeywell Aerospace Inc.",
     "sic": "3724",
     "sicDescription": "Aircraft Engines & Engine Parts"
+  },
+  "ALC": {
+    "sector": "Health Care",
+    "name": "ALCON INC",
+    "sic": "3851",
+    "sicDescription": "Ophthalmic Goods"
+  },
+  "MDY": {
+    "sector": "Other",
+    "name": "SPDR S&P MIDCAP 400 ETF TRUST",
+    "sic": null,
+    "sicDescription": null
+  },
+  "MS": {
+    "sector": "Financials",
+    "name": "MORGAN STANLEY",
+    "sic": "6211",
+    "sicDescription": "Security Brokers, Dealers & Flotation Companies"
+  },
+  "ESQ": {
+    "sector": "Financials",
+    "name": "Esquire Financial Holdings, Inc.",
+    "sic": "6029",
+    "sicDescription": "Commercial Banks, NEC"
+  },
+  "IEMG": {
+    "sector": "Funds & other",
+    "name": null,
+    "sic": null
+  },
+  "WSM": {
+    "sector": "Consumer Discretionary",
+    "name": "WILLIAMS SONOMA INC",
+    "sic": "5700",
+    "sicDescription": "Retail-Home Furniture, Furnishings & Equipment Stores"
+  },
+  "GWW": {
+    "sector": "Industrials",
+    "name": "W.W. GRAINGER, INC.",
+    "sic": "5000",
+    "sicDescription": "Wholesale-Durable Goods"
+  },
+  "VOO": {
+    "sector": "Funds & other",
+    "name": null,
+    "sic": null
+  },
+  "EFG": {
+    "sector": "Funds & other",
+    "name": null,
+    "sic": null
+  },
+  "EFV": {
+    "sector": "Funds & other",
+    "name": null,
+    "sic": null
+  },
+  "CMS": {
+    "sector": "Utilities",
+    "name": "CMS ENERGY CORP",
+    "sic": "4931",
+    "sicDescription": "Electric & Other Services Combined"
+  },
+  "IVE": {
+    "sector": "Funds & other",
+    "name": null,
+    "sic": null
+  },
+  "IVW": {
+    "sector": "Funds & other",
+    "name": null,
+    "sic": null
+  },
+  "IJJ": {
+    "sector": "Funds & other",
+    "name": null,
+    "sic": null
+  },
+  "RACE": {
+    "sector": "Consumer Discretionary",
+    "name": "Ferrari N.V.",
+    "sic": "3711",
+    "sicDescription": "Motor Vehicles & Passenger Car Bodies"
+  },
+  "UNM": {
+    "sector": "Financials",
+    "name": "Unum Group",
+    "sic": "6321",
+    "sicDescription": "Accident & Health Insurance"
+  },
+  "CASY": {
+    "sector": "Consumer Discretionary",
+    "name": "CASEYS GENERAL STORES INC",
+    "sic": "5500",
+    "sicDescription": "Retail-Auto Dealers & Gasoline Stations"
+  },
+  "LAR": {
+    "sector": "Materials",
+    "name": "Lithium Argentina AG",
+    "sic": "1000",
+    "sicDescription": "Metal Mining"
+  },
+  "CENX": {
+    "sector": "Materials",
+    "name": "CENTURY ALUMINUM CO",
+    "sic": "3334",
+    "sicDescription": "Primary Production of  Aluminum"
+  },
+  "SLG": {
+    "sector": "Real Estate",
+    "name": "SL GREEN REALTY CORP",
+    "sic": "6798",
+    "sicDescription": "Real Estate Investment Trusts"
+  },
+  "ADIG": {
+    "sector": "Industrials",
+    "name": "ADI GLOBAL DISTRIBUTION INC.",
+    "sic": "5072",
+    "sicDescription": "Wholesale-Hardware"
+  },
+  "BIO": {
+    "sector": "Health Care",
+    "name": "BIO-RAD LABORATORIES, INC.",
+    "sic": "3826",
+    "sicDescription": "Laboratory Analytical Instruments"
+  },
+  "LKQ": {
+    "sector": "Industrials",
+    "name": "LKQ CORP",
+    "sic": "5010",
+    "sicDescription": "Wholesale-Motor Vehicles & Motor Vehicle Parts & Supplies"
+  },
+  "MOD": {
+    "sector": "Industrials",
+    "name": "MODEXUS SOLUTIONS, INC.",
+    "sic": "3585",
+    "sicDescription": "Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip"
+  },
+  "DLTR": {
+    "sector": "Consumer Staples",
+    "name": "DOLLAR TREE, INC.",
+    "sic": "5331",
+    "sicDescription": "Retail-Variety Stores"
+  },
+  "RTO": {
+    "sector": "Industrials",
+    "name": "RENTOKIL INITIAL PLC /FI",
+    "sic": "8741",
+    "sicDescription": "Services-Management Services"
+  },
+  "NEM": {
+    "sector": "Materials",
+    "name": "NEWMONT Corp /DE/",
+    "sic": "1040",
+    "sicDescription": "Gold and Silver Ores"
+  },
+  "AEM": {
+    "sector": "Materials",
+    "name": "AGNICO EAGLE MINES LTD",
+    "sic": "1040",
+    "sicDescription": "Gold and Silver Ores"
+  },
+  "WDC": {
+    "sector": "Technology",
+    "name": "WESTERN DIGITAL CORP",
+    "sic": "3572",
+    "sicDescription": "Computer Storage Devices"
+  },
+  "NSIT": {
+    "sector": "Consumer Discretionary",
+    "name": "INSIGHT ENTERPRISES INC",
+    "sic": "5961",
+    "sicDescription": "Retail-Catalog & Mail-Order Houses"
+  },
+  "KRSA": {
+    "sector": "Health Care",
+    "name": "Korsana Biosciences, Inc.",
+    "sic": "2834",
+    "sicDescription": "Pharmaceutical Preparations"
+  },
+  "MKSI": {
+    "sector": "Technology",
+    "name": "MKS INC",
+    "sic": "3823",
+    "sicDescription": "Industrial Instruments For Measurement, Display, and Control"
+  },
+  "COGT": {
+    "sector": "Health Care",
+    "name": "Cogent Biosciences, Inc.",
+    "sic": "2834",
+    "sicDescription": "Pharmaceutical Preparations"
+  },
+  "MLTX": {
+    "sector": "Health Care",
+    "name": "MoonLake Immunotherapeutics",
+    "sic": "2834",
+    "sicDescription": "Pharmaceutical Preparations"
   }
 }

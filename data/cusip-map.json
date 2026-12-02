@@ -39,6 +39,11 @@
     "name": "THE CIGNA GROUP",
     "type": "Common Stock"
   },
+  "125896100": {
+    "ticker": "CMS",
+    "name": "CMS ENERGY CORP",
+    "type": "Common Stock"
+  },
   "126408103": {
     "ticker": "CSX",
     "name": "CSX CORP",
@@ -84,6 +89,11 @@
     "name": "CARVANA CO",
     "type": "Common Stock"
   },
+  "147528103": {
+    "ticker": "CASY",
+    "name": "CASEY'S GENERAL STORES INC",
+    "type": "Common Stock"
+  },
   "149123101": {
     "ticker": "CAT",
     "name": "CATERPILLAR INC",
@@ -102,6 +112,11 @@
   "155923105": {
     "ticker": "CTRI",
     "name": "CENTURI HOLDINGS INC",
+    "type": "Common Stock"
+  },
+  "156431108": {
+    "ticker": "CENX",
+    "name": "CENTURY ALUMINUM COMPANY",
     "type": "Common Stock"
   },
   "159864107": {
@@ -248,6 +263,11 @@
   "256677105": {
     "ticker": "DG",
     "name": "DOLLAR GENERAL CORP",
+    "type": "Common Stock"
+  },
+  "256746108": {
+    "ticker": "DLTR",
+    "name": "DOLLAR TREE INC",
     "type": "Common Stock"
   },
   "260003108": {
@@ -400,6 +420,11 @@
     "name": "GRAHAM HOLDINGS CO-CLASS B",
     "type": "Common Stock"
   },
+  "384802104": {
+    "ticker": "GWW",
+    "name": "WW GRAINGER INC",
+    "type": "Common Stock"
+  },
   "388689101": {
     "ticker": "GPK",
     "name": "GRAPHIC PACKAGING HOLDING CO",
@@ -525,6 +550,16 @@
     "name": "ISHARES MSCI SOUTH KOREA ETF",
     "type": "Mutual Fund"
   },
+  "464287309": {
+    "ticker": "IVW",
+    "name": "ISHARES S&P 500 GROWTH ETF",
+    "type": "Mutual Fund"
+  },
+  "464287408": {
+    "ticker": "IVE",
+    "name": "ISHARES S&P 500 VALUE ETF",
+    "type": "Mutual Fund"
+  },
   "464287606": {
     "ticker": "IJK",
     "name": "ISHARES S&P MID-CAP 400 GROW",
@@ -533,6 +568,11 @@
   "464287655": {
     "ticker": "IWM",
     "name": "ISHARES RUSSELL 2000 ETF",
+    "type": "Mutual Fund"
+  },
+  "464287705": {
+    "ticker": "IJJ",
+    "name": "ISHARES S&P MID-CAP 400 VALU",
     "type": "Mutual Fund"
   },
   "464287804": {
@@ -553,6 +593,16 @@
   "464288620": {
     "ticker": "USIG",
     "name": "ISHARES BROAD USD INVESTMENT",
+    "type": "Mutual Fund"
+  },
+  "464288877": {
+    "ticker": "EFV",
+    "name": "ISHARES MSCI EAFE VALUE ETF",
+    "type": "Mutual Fund"
+  },
+  "464288885": {
+    "ticker": "EFG",
+    "name": "ISHARES MSCI EAFE GROWTH ETF",
     "type": "Mutual Fund"
   },
   "465562106": {
@@ -603,6 +653,11 @@
   "501044101": {
     "ticker": "KR",
     "name": "KROGER CO",
+    "type": "Common Stock"
+  },
+  "501889208": {
+    "ticker": "LKQ",
+    "name": "LKQ CORP",
     "type": "Common Stock"
   },
   "502431109": {
@@ -760,6 +815,11 @@
     "name": "MICRON TECHNOLOGY INC",
     "type": "Common Stock"
   },
+  "607828100": {
+    "ticker": "MOD",
+    "name": "MODEXUS SOLUTIONS INC",
+    "type": "Common Stock"
+  },
   "609207105": {
     "ticker": "MDLZ",
     "name": "MONDELEZ INTERNATIONAL INC-A",
@@ -773,6 +833,11 @@
   "615369105": {
     "ticker": "MCO",
     "name": "MOODY'S CORP",
+    "type": "Common Stock"
+  },
+  "617446448": {
+    "ticker": "MS",
+    "name": "MORGAN STANLEY",
     "type": "Common Stock"
   },
   "629337106": {
@@ -808,6 +873,11 @@
   "650111107": {
     "ticker": "NYT",
     "name": "NEW YORK TIMES CO-A",
+    "type": "Common Stock"
+  },
+  "651639106": {
+    "ticker": "NEM",
+    "name": "NEWMONT CORP",
     "type": "Common Stock"
   },
   "654106103": {
@@ -969,6 +1039,11 @@
     "ticker": "RGEN",
     "name": "REPLIGEN CORP",
     "type": "Common Stock"
+  },
+  "760125104": {
+    "ticker": "RTO",
+    "name": "RENTOKIL INITIAL PLC-SP ADR",
+    "type": "Depositary Receipt"
   },
   "767292105": {
     "ticker": "RIOT",
@@ -1260,6 +1335,11 @@
     "name": "VEEVA SYSTEMS INC-CLASS A",
     "type": "Common Stock"
   },
+  "922908363": {
+    "ticker": "VOO",
+    "name": "VANGUARD S&P 500 ETF",
+    "type": "Mutual Fund"
+  },
   "922908538": {
     "ticker": "VOT",
     "name": "VNGRD MRNGSTR MC GRW ETF-USD",
@@ -1346,6 +1426,11 @@
     "name": "WEST PHARMACEUTICAL SERVICES",
     "type": "Common Stock"
   },
+  "958102105": {
+    "ticker": "WDC",
+    "name": "WESTERN DIGITAL CORP",
+    "type": "Common Stock"
+  },
   "960413102": {
     "ticker": "WLK",
     "name": "WESTLAKE CORP",
@@ -1359,6 +1444,11 @@
   "963320106": {
     "ticker": "WHR",
     "name": "WHIRLPOOL CORP",
+    "type": "Common Stock"
+  },
+  "969904101": {
+    "ticker": "WSM",
+    "name": "WILLIAMS-SONOMA INC",
     "type": "Common Stock"
   },
   "971378104": {
@@ -2368,9 +2458,10 @@
     "via": "sec-name"
   },
   "767292AB1": {
-    "ticker": null,
-    "name": "RIOT PLATFORMS INC",
-    "type": "Corp"
+    "ticker": "RIOT",
+    "name": "Riot Platforms, Inc.",
+    "type": "Corp",
+    "via": "sec-name"
   },
   "87918AAF2": {
     "ticker": null,
@@ -3246,9 +3337,10 @@
     "type": "Common Stock"
   },
   "53680QAA6": {
-    "ticker": null,
-    "name": "LITHIUM ARGENTINA AG",
-    "type": "Corp"
+    "ticker": "LAR",
+    "name": "Lithium Argentina AG",
+    "type": "Corp",
+    "via": "sec-name"
   },
   "051774115": {
     "ticker": "AUROW",
@@ -4135,6 +4227,93 @@
   "43849R105": {
     "ticker": "HONA",
     "name": "HONEYWELL AEROSPACE INC",
+    "type": "Common Stock"
+  },
+  "T19377109": null,
+  "H01301128": {
+    "ticker": "ALC",
+    "name": "ALCON INC",
+    "via": "sec-name"
+  },
+  "78467Y107": {
+    "ticker": "MDY",
+    "name": "STATE STREET SPDR S&P MIDCAP",
+    "type": "Mutual Fund"
+  },
+  "29667J101": {
+    "ticker": "ESQ",
+    "name": "ESQUIRE FINANCIAL HOLDINGS I",
+    "type": "Common Stock"
+  },
+  "46434G103": {
+    "ticker": "IEMG",
+    "name": "ISHARES CORE MSCI EMERGING",
+    "type": "Mutual Fund"
+  },
+  "N3167Y103": {
+    "ticker": "RACE",
+    "name": "Ferrari N.V.",
+    "via": "sec-name"
+  },
+  "91529Y106": {
+    "ticker": "UNM",
+    "name": "UNUM GROUP",
+    "type": "Common Stock"
+  },
+  "038169AB4": {
+    "ticker": null,
+    "name": "APPLIED DIGITAL CORP",
+    "type": "Corp"
+  },
+  "008474108": {
+    "ticker": "AEM",
+    "name": "AGNICO EAGLE MINES LTD",
+    "type": "Common Stock"
+  },
+  "45765U103": {
+    "ticker": "NSIT",
+    "name": "INSIGHT ENTERPRISES INC",
+    "type": "Common Stock"
+  },
+  "23255M303": {
+    "ticker": "KRSA",
+    "name": "KORSANA BIOSCIENCES INC",
+    "type": "Common Stock"
+  },
+  "55306N104": {
+    "ticker": "MKSI",
+    "name": "MKS INC",
+    "type": "Common Stock"
+  },
+  "19240Q201": {
+    "ticker": "COGT",
+    "name": "COGENT BIOSCIENCES INC",
+    "type": "Common Stock"
+  },
+  "61559X104": {
+    "ticker": "MLTX",
+    "name": "MOONLAKE IMMUNOTHERAPEUTICS",
+    "type": "Common Stock"
+  },
+  "94352A104": {
+    "ticker": "WVE",
+    "name": "WAVE LIFE SCIENCES INC",
+    "type": "Common Stock"
+  },
+  "M8769Q102": null,
+  "78440X887": {
+    "ticker": "SLG",
+    "name": "SL GREEN REALTY CORP",
+    "type": "REIT"
+  },
+  "001026103": {
+    "ticker": "ADIG",
+    "name": "ADI GLOBAL DISTRIB",
+    "type": "Common Stock"
+  },
+  "090572207": {
+    "ticker": "BIO",
+    "name": "BIO-RAD LABORATORIES-A",
     "type": "Common Stock"
   }
 }
