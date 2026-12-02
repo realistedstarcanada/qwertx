@@ -15,7 +15,7 @@
   "rows": 1372,
   "from": "2026-04-01",
   "to": "2026-04-30",
-  "mapped": 1229,
+  "mapped": 1226,
   "stocks": 1323,
   "untyped": 0,
   "transactions": [
@@ -12775,8 +12775,7 @@
       "lo": 15001,
       "hi": 50000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "SKYD"
+      "cls": "stock"
     },
     {
       "no": 989,
@@ -17060,8 +17059,7 @@
       "lo": 1001,
       "hi": 15000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "WAB"
+      "cls": "stock"
     },
     {
       "no": 1321,
@@ -17073,8 +17071,7 @@
       "lo": 1001,
       "hi": 15000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "WAB"
+      "cls": "stock"
     },
     {
       "no": 1322,

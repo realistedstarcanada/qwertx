@@ -15,7 +15,7 @@
   "rows": 1030,
   "from": "2026-06-01",
   "to": "2026-06-29",
-  "mapped": 869,
+  "mapped": 868,
   "stocks": 915,
   "untyped": 0,
   "transactions": [
@@ -1457,8 +1457,7 @@
       "lo": 1001,
       "hi": 15000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "WAB"
+      "cls": "stock"
     },
     {
       "no": 114,
