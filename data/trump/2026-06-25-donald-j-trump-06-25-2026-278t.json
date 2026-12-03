@@ -15,7 +15,7 @@
   "rows": 1372,
   "from": "2026-04-01",
   "to": "2026-04-30",
-  "mapped": 1226,
+  "mapped": 1225,
   "stocks": 1323,
   "untyped": 0,
   "transactions": [
@@ -4122,9 +4122,7 @@
       "lo": 15001,
       "hi": 50000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "CWT",
-      "fz": 0.86
+      "cls": "stock"
     },
     {
       "no": 320,
