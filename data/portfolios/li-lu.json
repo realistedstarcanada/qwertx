@@ -2,24 +2,40 @@
   "slug": "li-lu",
   "entityName": "Himalaya Capital Management LLC",
   "cik": "0001709323",
-  "period": "2026-06-30",
-  "filingDate": "2026-08-14",
+  "period": "2026-09-30",
+  "filingDate": "2026-11-16",
   "form": "13F-HR",
-  "accession": "0002043585-26-000022",
-  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000022/0002043585-26-000022-index.htm",
-  "prevPeriod": "2026-03-31",
-  "prevAccession": "0002043585-26-000013",
-  "prevTotalValue": 3201226867,
-  "totalValue": 3702921099,
+  "accession": "0002043585-26-000030",
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/0002043585-26-000030-index.htm",
+  "prevPeriod": "2026-06-30",
+  "prevAccession": "0002043585-26-000022",
+  "prevTotalValue": 3702921099,
+  "totalValue": 3781431260,
   "holdingsCount": 8,
   "counts": {
     "new": 0,
     "added": 2,
     "reduced": 0,
     "unchanged": 6,
-    "sold": 6
+    "sold": 0
   },
   "holdings": [
+    {
+      "key": "722304102",
+      "cusip": "722304102",
+      "issuer": "PDD HOLDINGS INC",
+      "cls": "SPON ADS",
+      "putCall": null,
+      "shType": "SH",
+      "shares": 11761119,
+      "value": 916661615,
+      "weight": 0.2424112860906534,
+      "prevShares": 10761119,
+      "sharesChangePct": 0.09292713889698645,
+      "status": "added",
+      "flow": 77940000.01190363,
+      "ticker": "PDD"
+    },
     {
       "key": "02079K305",
       "cusip": "02079K305",
@@ -28,8 +44,8 @@
       "putCall": null,
       "shType": "SH",
       "shares": 2543300,
-      "value": 908899121,
-      "weight": 0.24545462803554055,
+      "value": 875098664,
+      "weight": 0.23141995816684502,
       "prevShares": 2543300,
       "sharesChangePct": 0,
       "status": "unchanged",
@@ -44,29 +60,13 @@
       "putCall": null,
       "shType": "SH",
       "shares": 2451300,
-      "value": 866117829,
-      "weight": 0.23390123792643092,
+      "value": 835255962,
+      "weight": 0.2208835503200447,
       "prevShares": 2451300,
       "sharesChangePct": 0,
       "status": "unchanged",
       "flow": 0,
       "ticker": "GOOG"
-    },
-    {
-      "key": "722304102",
-      "cusip": "722304102",
-      "issuer": "PDD HOLDINGS INC",
-      "cls": "SPON ADS",
-      "putCall": null,
-      "shType": "SH",
-      "shares": 10761119,
-      "value": 820858157,
-      "weight": 0.22167854379119192,
-      "prevShares": 4608000,
-      "sharesChangePct": 1.335312282986111,
-      "status": "added",
-      "flow": 469359917.13702667,
-      "ticker": "PDD"
     },
     {
       "key": "084670702",
@@ -76,12 +76,12 @@
       "putCall": null,
       "shType": "SH",
       "shares": 1108318,
-      "value": 554591244,
-      "weight": 0.14977128304185883,
-      "prevShares": 897749,
-      "sharesChangePct": 0.2345521966607593,
-      "status": "added",
-      "flow": 105366621.9062002,
+      "value": 551886948,
+      "weight": 0.14594657685249052,
+      "prevShares": 1108318,
+      "sharesChangePct": 0,
+      "status": "unchanged",
+      "flow": 0,
       "ticker": "BRK.B"
     },
     {
@@ -92,13 +92,29 @@
       "putCall": null,
       "shType": "SH",
       "shares": 2776351,
-      "value": 358399151,
-      "weight": 0.09678822243789861,
+      "value": 344073179,
+      "weight": 0.09099019798127972,
       "prevShares": 2776351,
       "sharesChangePct": 0,
       "status": "unchanged",
       "flow": 0,
       "ticker": "EWBC"
+    },
+    {
+      "key": "88034P109",
+      "cusip": "88034P109",
+      "issuer": "TENCENT MUSIC ENTERTAINM",
+      "cls": "SPON ADS",
+      "putCall": null,
+      "shType": "SH",
+      "shares": 14824464,
+      "value": 117558000,
+      "weight": 0.031088228746487912,
+      "prevShares": 6590836,
+      "sharesChangePct": 1.2492539641405127,
+      "status": "added",
+      "flow": 65292670.30659591,
+      "ticker": "TME"
     },
     {
       "key": "227046109",
@@ -108,29 +124,13 @@
       "putCall": null,
       "shType": "SH",
       "shares": 887093,
-      "value": 107018900,
-      "weight": 0.028901209920163085,
+      "value": 104064880,
+      "weight": 0.02751997136660895,
       "prevShares": 887093,
       "sharesChangePct": 0,
       "status": "unchanged",
       "flow": 0,
       "ticker": "CROX"
-    },
-    {
-      "key": "88034P109",
-      "cusip": "88034P109",
-      "issuer": "TENCENT MUSIC ENTERTAINM",
-      "cls": "SPON ADS",
-      "putCall": null,
-      "shType": "SH",
-      "shares": 6590836,
-      "value": 55033481,
-      "weight": 0.014862180297296149,
-      "prevShares": 6590836,
-      "sharesChangePct": 0,
-      "status": "unchanged",
-      "flow": 0,
-      "ticker": "TME"
     },
     {
       "key": "037833100",
@@ -140,8 +140,8 @@
       "putCall": null,
       "shType": "SH",
       "shares": 110600,
-      "value": 32003216,
-      "weight": 0.008642694549619946,
+      "value": 36832012,
+      "weight": 0.009740230475589817,
       "prevShares": 110600,
       "sharesChangePct": 0,
       "status": "unchanged",
@@ -149,97 +149,8 @@
       "ticker": "AAPL"
     }
   ],
-  "sold": [
-    {
-      "key": "060505104",
-      "cusip": "060505104",
-      "issuer": "BK OF AMERICA CORP",
-      "cls": "COM",
-      "putCall": null,
-      "prevShares": 2997987,
-      "prevValue": 146151866,
-      "prevWeight": 0.04565495420103258,
-      "flow": -146151866,
-      "ticker": "BAC"
-    },
-    {
-      "key": "674599105",
-      "cusip": "674599105",
-      "issuer": "OCCIDENTAL PETE CORP",
-      "cls": "COM",
-      "putCall": null,
-      "prevShares": 1466500,
-      "prevValue": 95322500,
-      "prevWeight": 0.029776864920957817,
-      "flow": -95322500,
-      "ticker": "OXY"
-    },
-    {
-      "key": "78409V104",
-      "cusip": "78409V104",
-      "issuer": "S&P GLOBAL INC",
-      "cls": "COM",
-      "putCall": null,
-      "prevShares": 121463,
-      "prevValue": 51663072,
-      "prevWeight": 0.01613852255601477,
-      "flow": -51663072,
-      "ticker": "SPGI"
-    },
-    {
-      "key": "093671105",
-      "cusip": "093671105",
-      "issuer": "BLOCK H & R INC",
-      "cls": "COM",
-      "putCall": null,
-      "prevShares": 1626906,
-      "prevValue": 51637996,
-      "prevWeight": 0.016130689309249758,
-      "flow": -51637996,
-      "ticker": "HRB"
-    },
-    {
-      "key": "615369105",
-      "cusip": "615369105",
-      "issuer": "MOODYS CORP",
-      "cls": "COM",
-      "putCall": null,
-      "prevShares": 117784,
-      "prevValue": 51383270,
-      "prevWeight": 0.016051117941588863,
-      "flow": -51383270,
-      "ticker": "MCO"
-    },
-    {
-      "key": "55354G100",
-      "cusip": "55354G100",
-      "issuer": "MSCI INC",
-      "cls": "COM",
-      "putCall": null,
-      "prevShares": 18939,
-      "prevValue": 10208310,
-      "prevWeight": 0.0031888742735583196,
-      "flow": -10208310,
-      "ticker": "MSCI"
-    }
-  ],
+  "sold": [],
   "history": [
-    {
-      "period": "2024-06-30",
-      "filingDate": "2024-08-14",
-      "acc": "0001709323-24-000005",
-      "total": 2561616158,
-      "count": 7,
-      "w": {
-        "674599105": 3.608,
-        "060505104": 28.072,
-        "02079K107": 21.796,
-        "02079K305": 18.085,
-        "084670702": 14.257,
-        "27579R104": 7.937,
-        "037833100": 6.246
-      }
-    },
     {
       "period": "2024-09-30",
       "filingDate": "2024-11-14",
@@ -384,7 +295,24 @@
         "88034P109": 1.486,
         "037833100": 0.864
       }
+    },
+    {
+      "period": "2026-09-30",
+      "filingDate": "2026-11-16",
+      "acc": "0002043585-26-000030",
+      "total": 3781431260,
+      "count": 8,
+      "w": {
+        "227046109": 2.752,
+        "722304102": 24.241,
+        "02079K305": 23.142,
+        "02079K107": 22.088,
+        "084670702": 14.595,
+        "27579R104": 9.099,
+        "88034P109": 3.109,
+        "037833100": 0.974
+      }
     }
   ],
-  "updatedAt": "2026-10-19T18:49:54.779Z"
+  "updatedAt": "2026-12-02T10:29:55.932Z"
 }

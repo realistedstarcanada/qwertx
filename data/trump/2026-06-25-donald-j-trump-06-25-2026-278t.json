@@ -15,7 +15,7 @@
   "rows": 1372,
   "from": "2026-04-01",
   "to": "2026-04-30",
-  "mapped": 1234,
+  "mapped": 1225,
   "stocks": 1323,
   "untyped": 0,
   "transactions": [
@@ -430,8 +430,7 @@
       "lo": 50001,
       "hi": 100000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "KVUE"
+      "cls": "stock"
     },
     {
       "page": 2,
@@ -2508,8 +2507,7 @@
       "lo": 15001,
       "hi": 50000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "ACA"
+      "cls": "stock"
     },
     {
       "no": 195,
@@ -3161,7 +3159,8 @@
       "hi": 250000,
       "checked": 2,
       "cls": "stock",
-      "tk": "BNY"
+      "tk": "BNY",
+      "fz": 0.86
     },
     {
       "no": 245,
@@ -4123,9 +4122,7 @@
       "lo": 15001,
       "hi": 50000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "CWT",
-      "fz": 0.86
+      "cls": "stock"
     },
     {
       "no": 320,
@@ -9621,8 +9618,7 @@
       "lo": 1001,
       "hi": 15000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "KVUE"
+      "cls": "stock"
     },
     {
       "no": 745,
@@ -9634,8 +9630,7 @@
       "lo": 1001,
       "hi": 15000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "KVUE"
+      "cls": "stock"
     },
     {
       "no": 746,
@@ -9647,8 +9642,7 @@
       "lo": 1001,
       "hi": 15000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "KVUE"
+      "cls": "stock"
     },
     {
       "no": 747,
@@ -12779,8 +12773,7 @@
       "lo": 15001,
       "hi": 50000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "SKYD"
+      "cls": "stock"
     },
     {
       "no": 989,
@@ -17064,8 +17057,7 @@
       "lo": 1001,
       "hi": 15000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "WAB"
+      "cls": "stock"
     },
     {
       "no": 1321,
@@ -17077,8 +17069,7 @@
       "lo": 1001,
       "hi": 15000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "WAB"
+      "cls": "stock"
     },
     {
       "no": 1322,
