@@ -524,7 +524,7 @@
         '<p class="form-note">From ' + basis + '.' + fxNote + ' ' + plural(M.sized.length, 'position') + ' with a size' + (M.rows.length > M.sized.length ? ', ' + (M.rows.length - M.sized.length) + ' without' : '') + '.' +
           (M.rows.some(function (r) { return r.w.shares && !r.v; }) ? ' Holdings in shares count once you add their average price.' : '') + '</p>'
         : '<div class="px-big muted">—</div><p class="form-note">Add how much you own on each holding (optional) to see your total, your weights and what you really own.</p>') +
-      (M.sized.some(function (r) { return r.d && r.d.hist && r.d.q; }) ? perfChart(M) : soon('Performance tracking starts with live prices', 'Once live price data is switched on, this charts how your current holdings have moved over the past year.')) +
+      (M.sized.some(function (r) { return r.d && r.d.hist && r.d.q; }) ? perfChart(M) : M.sized.length || !M.rows.some(function (r) { return r.d && r.d.hist && r.d.q; }) ? soon('Performance tracking starts with live prices', 'Once live price data is switched on, this charts how your current holdings have moved over the past year.') : '') +
       '</section>';
 
     // Health cards
@@ -551,7 +551,7 @@
     // Holdings table, then the add box (members look at what they own far more often than they add to it)
     html += '<section class="card" aria-label="Your holdings"><h2 class="px-h2">Your holdings <span class="form-note">' + plural(stocks.length, 'stock') + ' · ' + plural(M.rows.length - stocks.length, 'ETF') + '</span></h2><div class="px-table-wrap"><table class="px-table"><thead><tr><th>Holding</th><th>Your position</th><th>Weight</th><th class="num">Value</th><th>Smart money</th><th>Earnings</th><th><span class="sr-only">Actions</span></th></tr></thead><tbody>' +
       (me.watchlist || []).map(function (w) { return holdingRow(w, M); }).join('') + '</tbody></table></div>' +
-      '<p class="form-note">Values use ' + basis + '. Amounts are shown as you entered them.</p></section>';
+      (basis ? '<p class="form-note">Values use ' + basis + '. Amounts are shown as you entered them.</p>' : '') + '</section>';
     html += addBox(me);
 
     // Allocation + country/sector
