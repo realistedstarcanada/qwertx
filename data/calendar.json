@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-04T21:13:55.135Z",
+  "updatedAt": "2026-12-05T02:58:25.069Z",
   "econ": [
-    {
-      "id": "1001660034502",
-      "country": "US",
-      "title": "API Crude Oil Stock Change",
-      "date": "2026-11-24T21:30:00.000Z",
-      "period": "w/o Nov. 16, 2026",
-      "actual": 0.126,
-      "forecast": 1.45,
-      "previous": 5.278,
-      "unit": "",
-      "scale": "M",
-      "importance": 0,
-      "source": "American Petroleum Institute (API)"
-    },
     {
       "id": "1001665475001",
       "country": "US",
@@ -4777,71 +4763,6 @@
     }
   ],
   "earnings": [
-    {
-      "date": "2026-10-16",
-      "ticker": "TRV",
-      "name": "The Travelers Companies, Inc.",
-      "time": "",
-      "marketCap": 82425324000,
-      "quarter": "Sep/2026",
-      "epsForecast": 7.07,
-      "estimates": 12,
-      "lastYearEps": null,
-      "eps": 9.18,
-      "surprise": 29.84
-    },
-    {
-      "date": "2026-10-16",
-      "ticker": "TFC",
-      "name": "Truist Financial Corporation",
-      "time": "",
-      "marketCap": 55609864000,
-      "quarter": "Sep/2026",
-      "epsForecast": 1.17,
-      "estimates": 9,
-      "lastYearEps": null,
-      "eps": 1.16,
-      "surprise": -0.85
-    },
-    {
-      "date": "2026-10-16",
-      "ticker": "MTB",
-      "name": "M&T Bank Corporation",
-      "time": "",
-      "marketCap": 29887432700,
-      "quarter": "Sep/2026",
-      "epsForecast": 4.98,
-      "estimates": 7,
-      "lastYearEps": null,
-      "eps": 5.08,
-      "surprise": 2.01
-    },
-    {
-      "date": "2026-10-16",
-      "ticker": "CFG",
-      "name": "Citizens Financial Group, Inc.",
-      "time": "",
-      "marketCap": 25147510800,
-      "quarter": "Sep/2026",
-      "epsForecast": 1.38,
-      "estimates": 8,
-      "lastYearEps": null,
-      "eps": 1.41,
-      "surprise": 2.17
-    },
-    {
-      "date": "2026-10-16",
-      "ticker": "RF",
-      "name": "Regions Financial Corporation",
-      "time": "",
-      "marketCap": 22494453800,
-      "quarter": "Sep/2026",
-      "epsForecast": 0.67,
-      "estimates": 9,
-      "lastYearEps": null,
-      "eps": 0.73,
-      "surprise": 8.96
-    },
     {
       "date": "2026-10-19",
       "ticker": "FITB",
@@ -20151,7 +20072,7 @@
       "marketCap": 34682499000,
       "quarter": "Oct/2026",
       "epsForecast": 1.16,
-      "estimates": null,
+      "estimates": 1,
       "lastYearEps": null,
       "eps": null,
       "surprise": null
@@ -20398,7 +20319,7 @@
       "marketCap": 65119296,
       "quarter": "Sep/2026",
       "epsForecast": null,
-      "estimates": 10,
+      "estimates": 2,
       "lastYearEps": -0.8,
       "eps": null,
       "surprise": null
@@ -22582,7 +22503,7 @@
       "marketCap": 6105019900,
       "quarter": "Dec/2026",
       "epsForecast": 0.15,
-      "estimates": 5,
+      "estimates": 4,
       "lastYearEps": null,
       "eps": null,
       "surprise": null
