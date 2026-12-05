@@ -4,262 +4,232 @@
   "index": "Actively managed",
   "series": "S000068402",
   "cik": "0001485894",
-  "acc": "0002071691-26-021114",
-  "filed": "2026-08-28",
-  "url": "https://www.sec.gov/Archives/edgar/data/1485894/000207169126021114/",
+  "acc": "0002071691-26-029230",
+  "filed": "2026-11-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/1485894/000207169126029230/",
   "source": "SEC Form N-PORT",
-  "period": "2026-06-30",
-  "netAssets": 44746089285.72,
-  "count": 129,
+  "period": "2026-09-30",
+  "netAssets": 45266847207.63,
+  "count": 137,
   "top": [
     [
-      "ABBV",
-      1.72,
-      "US"
-    ],
-    [
-      "HWM",
-      1.68,
-      "US"
-    ],
-    [
-      "JNJ",
-      1.66,
-      "US"
-    ],
-    [
-      "Eaton Corp. plc",
-      1.62,
-      "IE"
-    ],
-    [
-      "Trane Technologies plc",
-      1.6,
-      "IE"
-    ],
-    [
-      "LRCX",
-      1.56,
+      "MSFT",
+      2.02,
       "US"
     ],
     [
       "NVDA",
-      1.52,
+      1.92,
       "US"
     ],
     [
       "AAPL",
-      1.52,
+      1.92,
       "US"
     ],
     [
-      "ROST",
-      1.51,
-      "US"
-    ],
-    [
-      "GOOGL",
-      1.5,
-      "US"
-    ],
-    [
-      "NEE",
-      1.48,
-      "US"
-    ],
-    [
-      "VRTX",
-      1.46,
-      "US"
-    ],
-    [
-      "AMZN",
-      1.46,
-      "US"
-    ],
-    [
-      "EOG",
-      1.45,
-      "US"
-    ],
-    [
-      "MMM",
-      1.42,
-      "US"
-    ],
-    [
-      "RTX",
-      1.42,
-      "US"
-    ],
-    [
-      "V",
-      1.41,
-      "US"
-    ],
-    [
-      "AXP",
-      1.39,
-      "US"
-    ],
-    [
-      "YUM",
-      1.38,
-      "US"
-    ],
-    [
-      "PM",
-      1.34,
-      "US"
-    ],
-    [
-      "LOW",
-      1.33,
-      "US"
-    ],
-    [
-      "MA",
-      1.33,
-      "US"
-    ],
-    [
-      "AVGO",
-      1.32,
-      "US"
-    ],
-    [
-      "CDNS",
-      1.29,
-      "US"
-    ],
-    [
-      "MSFT",
-      1.28,
-      "US"
-    ],
-    [
-      "ECL",
-      1.27,
-      "US"
-    ],
-    [
-      "MDLZ",
-      1.23,
-      "US"
-    ],
-    [
-      "BMY",
-      1.23,
-      "US"
-    ],
-    [
-      "DIS",
-      1.22,
-      "US"
-    ],
-    [
-      "SYK",
-      1.22,
-      "US"
-    ],
-    [
-      "MCD",
-      1.21,
+      "JPMorgan Prime Money Market Fund",
+      1.91,
       "US"
     ],
     [
       "META",
-      1.21,
+      1.88,
       "US"
     ],
     [
-      "PEP",
-      1.19,
+      "AMZN",
+      1.84,
       "US"
     ],
     [
-      "EMR",
-      1.18,
+      "Trane Technologies plc",
+      1.8,
+      "IE"
+    ],
+    [
+      "JNJ",
+      1.78,
+      "US"
+    ],
+    [
+      "GOOGL",
+      1.75,
+      "US"
+    ],
+    [
+      "MA",
+      1.73,
+      "US"
+    ],
+    [
+      "LRCX",
+      1.7,
+      "US"
+    ],
+    [
+      "MMM",
+      1.69,
+      "US"
+    ],
+    [
+      "ABBV",
+      1.69,
+      "US"
+    ],
+    [
+      "NEE",
+      1.67,
+      "US"
+    ],
+    [
+      "AVGO",
+      1.63,
+      "US"
+    ],
+    [
+      "EOG",
+      1.52,
+      "US"
+    ],
+    [
+      "Eaton Corp. plc",
+      1.49,
+      "IE"
+    ],
+    [
+      "V",
+      1.45,
+      "US"
+    ],
+    [
+      "LOW",
+      1.4,
+      "US"
+    ],
+    [
+      "PM",
+      1.39,
+      "US"
+    ],
+    [
+      "ROST",
+      1.33,
+      "US"
+    ],
+    [
+      "HWM",
+      1.32,
+      "US"
+    ],
+    [
+      "C",
+      1.31,
+      "US"
+    ],
+    [
+      "AMD",
+      1.24,
       "US"
     ],
     [
       "COST",
-      1.11,
+      1.24,
       "US"
     ],
     [
-      "ADI",
-      1.1,
+      "MDLZ",
+      1.22,
       "US"
     ],
     [
-      "APH",
+      "RTX",
+      1.17,
+      "US"
+    ],
+    [
+      "PEP",
+      1.16,
+      "US"
+    ],
+    [
+      "VRTX",
+      1.13,
+      "US"
+    ],
+    [
+      "VRT",
+      1.12,
+      "US"
+    ],
+    [
+      "ECL",
       1.08,
       "US"
     ],
     [
-      "ETR",
-      1.07,
+      "REGN",
+      1.01,
       "US"
     ],
     [
-      "REGN",
-      1.05,
+      "DIS",
+      1,
+      "US"
+    ],
+    [
+      "BNP Paribas Issuance BV",
+      0.99,
+      "NL"
+    ],
+    [
+      "Royal Bank of Canada",
+      0.99,
+      "CA"
+    ],
+    [
+      "Citigroup Global Markets Holdings, Inc.",
+      0.99,
+      "US"
+    ],
+    [
+      "Morgan Stanley Finance LLC",
+      0.99,
       "US"
     ],
     [
       "LLY",
-      1.04,
-      "US"
-    ],
-    [
-      "CMG",
-      1.02,
-      "US"
-    ],
-    [
-      "SRE",
-      0.98,
-      "US"
-    ],
-    [
-      "EQIX",
-      0.98,
-      "US"
-    ],
-    [
-      "BNP Paribas Issuance BV",
-      0.96,
-      "NL"
-    ],
-    [
-      "BNP Paribas Issuance BV",
-      0.95,
-      "NL"
-    ],
-    [
-      "VRT",
-      0.95,
+      0.99,
       "US"
     ],
     [
       "Barclays Bank plc",
-      0.94,
+      0.98,
       "GB"
     ],
     [
-      "National Bank of Canada",
-      0.94,
-      "CA"
+      "EMR",
+      0.93,
+      "US"
     ],
     [
-      "BNP Paribas Issuance BV",
+      "EQIX",
       0.93,
-      "NL"
+      "US"
     ],
     [
-      "Citigroup Global Markets Holdings, Inc.",
-      0.93,
+      "SRE",
+      0.92,
+      "US"
+    ],
+    [
+      "PGR",
+      0.92,
+      "US"
+    ],
+    [
+      "Royal Bank of Canada",
+      0.92,
       "US"
     ],
     [
@@ -273,69 +243,99 @@
       "CA"
     ],
     [
-      "National Bank of Canada",
-      0.91,
-      "CA"
-    ],
-    [
-      "WMT",
+      "Citigroup Global Markets Holdings, Inc.",
       0.91,
       "US"
     ],
     [
-      "Barclays Bank plc",
-      0.89,
-      "GB"
-    ],
-    [
-      "Royal Bank of Canada",
-      0.88,
-      "CA"
-    ],
-    [
-      "GS Finance Corp.",
-      0.88,
-      "US"
-    ],
-    [
-      "Barclays Bank plc",
-      0.88,
-      "GB"
-    ],
-    [
-      "GS Finance Corp.",
-      0.88,
+      "ETR",
+      0.9,
       "US"
     ],
     [
       "BNP Paribas Issuance BV",
-      0.88,
+      0.86,
       "NL"
+    ],
+    [
+      "CMG",
+      0.86,
+      "US"
+    ],
+    [
+      "BofA Finance LLC",
+      0.86,
+      "US"
+    ],
+    [
+      "NFLX",
+      0.86,
+      "US"
+    ],
+    [
+      "BofA Finance LLC",
+      0.86,
+      "US"
+    ],
+    [
+      "BofA Finance LLC",
+      0.86,
+      "US"
+    ],
+    [
+      "BNP Paribas Issuance BV",
+      0.86,
+      "NL"
+    ],
+    [
+      "BNP Paribas Issuance BV",
+      0.86,
+      "US"
+    ],
+    [
+      "Chubb Ltd.",
+      0.83,
+      "CH"
+    ],
+    [
+      "MU",
+      0.83,
+      "US"
+    ],
+    [
+      "PG",
+      0.76,
+      "US"
+    ],
+    [
+      "WMT",
+      0.74,
+      "US"
     ]
   ],
-  "top10": 15.9,
+  "top10": 18.6,
   "countries": {
-    "US": 83.8,
-    "IE": 5.1,
-    "NL": 4.2,
-    "CA": 3.6,
-    "GB": 2.7,
-    "CH": 0.4
+    "US": 87.4,
+    "IE": 5.5,
+    "NL": 3.1,
+    "CA": 1.9,
+    "GB": 1,
+    "CH": 0.8
   },
   "sectors": {
-    "Other": 20,
-    "Technology": 15,
-    "Health Care": 12.9,
-    "Consumer Discretionary": 9.7,
-    "Consumer Staples": 8.9,
-    "Financials": 7.7,
-    "Industrials": 7.2,
-    "Communication": 5.4,
-    "Utilities": 4.8,
-    "Real Estate": 2.7,
-    "Materials": 2.7,
-    "Energy": 1.8,
-    "Cash & other": 0.8
+    "Other": 20.4,
+    "Technology": 15.2,
+    "Health Care": 11.5,
+    "Consumer Staples": 8.8,
+    "Consumer Discretionary": 8.6,
+    "Financials": 8.4,
+    "Communication": 7.1,
+    "Industrials": 7,
+    "Utilities": 4.4,
+    "Energy": 2.5,
+    "Cash & other": 2,
+    "Real Estate": 1.9,
+    "Materials": 1.9
   },
-  "covered": 99.8
+  "covered": 99.7
 }

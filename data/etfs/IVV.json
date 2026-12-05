@@ -4,292 +4,297 @@
   "index": "S&P 500",
   "series": "S000004310",
   "cik": "0001100663",
-  "acc": "0002071691-26-019760",
-  "filed": "2026-08-25",
-  "url": "https://www.sec.gov/Archives/edgar/data/1100663/000207169126019760/",
+  "acc": "0002071691-26-029094",
+  "filed": "2026-11-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1100663/000207169126029094/",
   "source": "SEC Form N-PORT",
-  "period": "2026-06-30",
-  "netAssets": 888128937468.17,
+  "period": "2026-09-30",
+  "netAssets": 881268883563.93,
   "count": 508,
   "top": [
     [
       "NVDA",
-      7.51,
+      8.37,
       "US"
     ],
     [
       "AAPL",
-      6.58,
+      7.36,
       "US"
     ],
     [
       "MSFT",
-      4.29,
+      5.77,
       "US"
     ],
     [
       "AMZN",
-      3.61,
+      3.7,
       "US"
     ],
     [
       "GOOGL",
-      3.25,
+      3.06,
       "US"
     ],
     [
       "AVGO",
-      2.77,
+      2.53,
       "US"
     ],
     [
       "GOOG",
-      2.59,
-      "US"
-    ],
-    [
-      "MU",
-      2.02,
+      2.45,
       "US"
     ],
     [
       "META",
-      1.92,
+      2.42,
+      "US"
+    ],
+    [
+      "MU",
+      1.82,
       "US"
     ],
     [
       "TSLA",
-      1.83,
-      "US"
-    ],
-    [
-      "LLY",
-      1.47,
+      1.51,
       "US"
     ],
     [
       "AMD",
-      1.47,
+      1.51,
       "US"
     ],
     [
       "BRK.B",
-      1.42,
+      1.4,
+      "US"
+    ],
+    [
+      "LLY",
+      1.4,
       "US"
     ],
     [
       "JPM",
-      1.36,
+      1.33,
       "US"
     ],
     [
-      "INTC",
-      1.02,
+      "XOM",
+      1.01,
       "US"
     ],
     [
       "JNJ",
-      0.95,
-      "US"
-    ],
-    [
-      "AMAT",
-      0.89,
+      0.97,
       "US"
     ],
     [
       "V",
-      0.88,
+      0.93,
       "US"
     ],
     [
-      "Exxon Mobil Corp.",
-      0.88,
-      "US"
-    ],
-    [
-      "LRCX",
-      0.84,
+      "INTC",
+      0.9,
       "US"
     ],
     [
       "WMT",
-      0.77,
-      "US"
-    ],
-    [
-      "CAT",
-      0.76,
-      "US"
-    ],
-    [
-      "CSCO",
-      0.72,
+      0.7,
       "US"
     ],
     [
       "ABBV",
-      0.69,
-      "US"
-    ],
-    [
-      "COST",
-      0.64,
+      0.7,
       "US"
     ],
     [
       "MA",
+      0.68,
+      "US"
+    ],
+    [
+      "PLTR",
+      0.65,
+      "US"
+    ],
+    [
+      "CSCO",
       0.64,
       "US"
     ],
     [
-      "KLAC",
+      "LRCX",
+      0.62,
+      "US"
+    ],
+    [
+      "AMAT",
       0.61,
       "US"
     ],
     [
-      "GE",
-      0.6,
+      "COST",
+      0.61,
       "US"
     ],
     [
-      "UNH",
-      0.58,
+      "CVX",
+      0.61,
+      "US"
+    ],
+    [
+      "CAT",
+      0.56,
+      "US"
+    ],
+    [
+      "MRK",
+      0.54,
       "US"
     ],
     [
       "BAC",
-      0.58,
-      "US"
-    ],
-    [
-      "HD",
       0.54,
       "US"
     ],
     [
       "PG",
-      0.53,
-      "US"
-    ],
-    [
-      "SNDK",
-      0.52,
-      "US"
-    ],
-    [
-      "MRK",
-      0.49,
-      "US"
-    ],
-    [
-      "GEV",
-      0.49,
+      0.51,
       "US"
     ],
     [
       "KO",
+      0.5,
+      "US"
+    ],
+    [
+      "UNH",
+      0.5,
+      "US"
+    ],
+    [
+      "GE",
       0.49,
       "US"
     ],
     [
-      "CVX",
-      0.48,
-      "US"
-    ],
-    [
-      "NFLX",
-      0.47,
-      "US"
-    ],
-    [
-      "GS",
-      0.46,
+      "PANW",
+      0.49,
       "US"
     ],
     [
       "PM",
+      0.45,
+      "US"
+    ],
+    [
+      "NFLX",
       0.44,
       "US"
     ],
     [
-      "PANW",
+      "HD",
       0.43,
       "US"
     ],
     [
-      "TXN",
-      0.42,
-      "US"
-    ],
-    [
-      "PLTR",
+      "CRWD",
       0.41,
       "US"
     ],
     [
-      "IBM",
-      0.41,
-      "US"
-    ],
-    [
-      "MRVL",
+      "GS",
       0.4,
+      "US"
+    ],
+    [
+      "TXN",
+      0.39,
+      "US"
+    ],
+    [
+      "KLAC",
+      0.39,
+      "US"
+    ],
+    [
+      "SNDK",
+      0.38,
+      "US"
+    ],
+    [
+      "GEV",
+      0.38,
       "US"
     ],
     [
       "RTX",
-      0.4,
+      0.38,
+      "US"
+    ],
+    [
+      "TMO",
+      0.38,
       "US"
     ],
     [
       "WFC",
-      0.39,
-      "US"
-    ],
-    [
-      "MS",
-      0.39,
+      0.37,
       "US"
     ],
     [
       "ORCL",
-      0.39,
+      0.36,
       "US"
     ],
     [
-      "Linde plc",
-      0.37,
-      "IE"
-    ],
-    [
-      "C",
-      0.37,
-      "US"
-    ],
-    [
-      "WDC",
-      0.34,
-      "US"
-    ],
-    [
-      "APH",
-      0.34,
-      "US"
-    ],
-    [
-      "Seagate Technology Holdings plc",
-      0.34,
-      "IE"
-    ],
-    [
-      "GLW",
-      0.31,
+      "MRVL",
+      0.35,
       "US"
     ],
     [
       "AMGN",
-      0.3,
+      0.35,
+      "US"
+    ],
+    [
+      "MS",
+      0.34,
+      "US"
+    ],
+    [
+      "Linde plc",
+      0.33,
+      "IE"
+    ],
+    [
+      "C",
+      0.33,
+      "US"
+    ],
+    [
+      "ANET",
+      0.32,
+      "US"
+    ],
+    [
+      "Seagate Technology Holdings plc",
+      0.32,
+      "IE"
+    ],
+    [
+      "APH",
+      0.31,
+      "US"
+    ],
+    [
+      "IBM",
+      0.31,
       "US"
     ],
     [
@@ -298,46 +303,41 @@
       "US"
     ],
     [
-      "CRWD",
-      0.3,
-      "US"
-    ],
-    [
       "ADI",
-      0.3,
+      0.29,
       "US"
     ],
     [
-      "MCD",
-      0.3,
+      "VZ",
+      0.29,
       "US"
     ]
   ],
-  "top10": 36.4,
+  "top10": 39,
   "countries": {
-    "US": 97.2,
-    "IE": 2,
+    "US": 97.3,
+    "IE": 1.9,
     "CH": 0.3,
-    "BM": 0.2,
+    "BM": 0.1,
     "NL": 0.1,
-    "LR": 0.1,
     "CW": 0.1,
+    "LR": 0.1,
     "SG": 0.1,
-    "JE": 0.1
+    "JE": 0
   },
   "sectors": {
-    "Technology": 38.7,
-    "Financials": 12.1,
-    "Communication": 9.5,
-    "Consumer Discretionary": 9.1,
-    "Health Care": 7,
-    "Industrials": 6.9,
-    "Consumer Staples": 4.9,
-    "Other": 4.3,
-    "Utilities": 2.3,
-    "Energy": 1.8,
+    "Technology": 40.9,
+    "Financials": 11.7,
+    "Communication": 9.7,
+    "Consumer Discretionary": 8.5,
+    "Health Care": 7.4,
+    "Industrials": 6.1,
+    "Consumer Staples": 4.6,
+    "Energy": 3.3,
+    "Other": 2.7,
+    "Utilities": 2.1,
     "Real Estate": 1.7,
-    "Materials": 1.5,
+    "Materials": 1.4,
     "Cash & other": 0.3
   },
   "covered": 100.1

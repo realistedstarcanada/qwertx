@@ -4,157 +4,158 @@
   "index": "MVIS US Listed Semiconductor 25",
   "series": "S000034411",
   "cik": "0001137360",
-  "acc": "0001410368-26-086937",
-  "filed": "2026-08-26",
-  "url": "https://www.sec.gov/Archives/edgar/data/1137360/000141036826086937/",
+  "acc": "0001410368-26-116439",
+  "filed": "2026-11-17",
+  "url": "https://www.sec.gov/Archives/edgar/data/1137360/000141036826116439/",
   "source": "SEC Form N-PORT",
-  "period": "2026-06-30",
-  "netAssets": 77198271229.21,
+  "period": "2026-09-30",
+  "netAssets": 74879841691.47,
   "count": 26,
   "top": [
     [
       "NVDA",
-      17.55,
+      19.37,
       "US"
     ],
     [
       "TSM",
-      9.29,
+      9.24,
       "TW"
     ],
     [
-      "AMAT",
-      5.74,
-      "US"
-    ],
-    [
-      "MU",
-      5.67,
-      "US"
-    ],
-    [
       "AMD",
-      5.63,
-      "US"
-    ],
-    [
-      "KLAC",
       5.57,
       "US"
     ],
     [
-      "LRCX",
-      5.31,
+      "AVGO",
+      5.2,
       "US"
     ],
     [
-      "AVGO",
-      5.28,
+      "MU",
+      4.91,
       "US"
     ],
     [
       "INTC",
-      5.15,
+      4.82,
       "US"
     ],
     [
-      "ASML Holding NV",
-      5.04,
-      "NL"
-    ],
-    [
-      "MRVL",
-      4.66,
+      "AMAT",
+      4.64,
       "US"
     ],
     [
       "TXN",
-      4.17,
+      4.56,
       "US"
     ],
     [
+      "KLAC",
+      4.54,
+      "US"
+    ],
+    [
+      "ASML Holding NV",
+      4.47,
+      "NL"
+    ],
+    [
+      "MRVL",
+      4.47,
+      "US"
+    ],
+    [
+      "LRCX",
+      4.43,
+      "US"
+    ],
+    [
+      "SKHY",
+      4.4,
+      "KR"
+    ],
+    [
       "ADI",
-      4,
+      4.05,
       "US"
     ],
     [
       "QCOM",
-      3.74,
+      3.72,
       "US"
     ],
     [
       "CDNS",
-      2.15,
+      1.92,
       "US"
     ],
     [
       "SNPS",
-      1.79,
+      1.78,
       "US"
     ],
     [
       "TER",
-      1.5,
-      "US"
-    ],
-    [
-      "ALAB",
-      1.27,
-      "US"
-    ],
-    [
-      "STM",
       1.26,
-      "NL"
+      "US"
     ],
     [
       "MPWR",
-      1.22,
+      1.19,
       "US"
     ],
     [
       "ARM",
-      1.17,
+      1.13,
       "GB"
     ],
     [
+      "ALAB",
+      1.12,
+      "US"
+    ],
+    [
       "NXP Semiconductors NV",
-      1.15,
+      1.01,
+      "NL"
+    ],
+    [
+      "STM",
+      0.91,
       "NL"
     ],
     [
       "MCHP",
-      0.9,
+      0.78,
       "US"
     ],
     [
       "ON",
-      0.58,
-      "US"
-    ],
-    [
-      "SWKS",
-      0.16,
+      0.47,
       "US"
     ],
     [
       "State Street Global Advisors",
-      0,
+      0.19,
       "US"
     ]
   ],
-  "top10": 70.2,
+  "top10": 67.3,
   "countries": {
-    "US": 82,
-    "TW": 9.3,
-    "NL": 7.4,
-    "GB": 1.2
+    "US": 79,
+    "TW": 9.2,
+    "NL": 6.4,
+    "KR": 4.4,
+    "GB": 1.1
   },
   "sectors": {
-    "Technology": 88.4,
-    "Other": 6.2,
-    "Industrials": 5.3,
-    "Cash & other": 0
+    "Technology": 90,
+    "Other": 5.5,
+    "Industrials": 4.4,
+    "Cash & other": 0.2
   },
-  "covered": 100
+  "covered": 100.1
 }

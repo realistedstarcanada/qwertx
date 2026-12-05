@@ -4,188 +4,193 @@
   "index": "Russell 2000",
   "series": "S000004344",
   "cik": "0001100663",
-  "acc": "0002071691-26-019749",
-  "filed": "2026-08-25",
-  "url": "https://www.sec.gov/Archives/edgar/data/1100663/000207169126019749/",
+  "acc": "0002071691-26-029078",
+  "filed": "2026-11-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/1100663/000207169126029078/",
   "source": "SEC Form N-PORT",
-  "period": "2026-06-30",
-  "netAssets": 82970351735.73,
-  "count": 2017,
+  "period": "2026-09-30",
+  "netAssets": 78041729433.16,
+  "count": 1990,
   "top": [
     [
       "BlackRock Funds III",
-      17.02,
+      12.18,
+      "US"
+    ],
+    [
+      "BlackRock Funds III",
+      0.47,
+      "US"
+    ],
+    [
+      "TWST",
+      0.43,
       "US"
     ],
     [
       "MOG.A",
-      0.38,
-      "US"
-    ],
-    [
-      "HUT",
       0.37,
       "US"
     ],
     [
-      "VSAT",
-      0.35,
-      "US"
+      "JFrog Ltd.",
+      0.36,
+      "IL"
     ],
     [
-      "BTSG",
-      0.35,
-      "US"
-    ],
-    [
-      "CYTK",
-      0.35,
-      "US"
-    ],
-    [
-      "MXL",
-      0.34,
-      "US"
-    ],
-    [
-      "AGX",
-      0.34,
+      "TXG",
+      0.36,
       "US"
     ],
     [
       "UMBF",
-      0.33,
+      0.32,
       "US"
     ],
     [
-      "JFrog Ltd.",
-      0.31,
-      "IL"
-    ],
-    [
-      "RIOT",
-      0.3,
-      "US"
-    ],
-    [
-      "KRYS",
-      0.3,
-      "US"
-    ],
-    [
-      "ESCO Technologies, Inc.",
-      0.29,
-      "US"
-    ],
-    [
-      "CareTrust REIT, Inc.",
-      0.28,
-      "US"
-    ],
-    [
-      "Old National Bancorp",
-      0.28,
-      "US"
-    ],
-    [
-      "FirstCash Holdings, Inc.",
-      0.28,
-      "US"
-    ],
-    [
-      "COMP",
-      0.27,
-      "US"
-    ],
-    [
-      "D-Wave Quantum, Inc.",
-      0.27,
-      "US"
-    ],
-    [
-      "Alkermes plc",
-      0.27,
-      "IE"
-    ],
-    [
-      "EnerSys",
-      0.27,
-      "US"
-    ],
-    [
-      "SNEX",
-      0.27,
-      "US"
-    ],
-    [
-      "PRAX",
-      0.26,
-      "US"
-    ],
-    [
-      "Terex Corp.",
-      0.26,
-      "US"
-    ],
-    [
-      "CIFR",
-      0.26,
-      "US"
-    ],
-    [
-      "PLXS",
-      0.25,
-      "US"
-    ],
-    [
-      "NPO",
-      0.25,
-      "US"
-    ],
-    [
-      "Ryman Hospitality Properties, Inc.",
-      0.25,
+      "BTSG",
+      0.32,
       "US"
     ],
     [
       "GKOS",
-      0.25,
+      0.32,
       "US"
     ],
     [
-      "CORZ",
-      0.25,
+      "VSAT",
+      0.3,
+      "US"
+    ],
+    [
+      "CYTK",
+      0.3,
+      "US"
+    ],
+    [
+      "HUT",
+      0.3,
+      "US"
+    ],
+    [
+      "CTRE",
+      0.29,
+      "US"
+    ],
+    [
+      "ONB",
+      0.29,
+      "US"
+    ],
+    [
+      "KRYS",
+      0.29,
+      "US"
+    ],
+    [
+      "PTGX",
+      0.29,
+      "US"
+    ],
+    [
+      "FCFS",
+      0.29,
+      "US"
+    ],
+    [
+      "IDCC",
+      0.29,
+      "US"
+    ],
+    [
+      "EAT",
+      0.28,
+      "US"
+    ],
+    [
+      "SM",
+      0.28,
+      "US"
+    ],
+    [
+      "RHP",
+      0.27,
       "US"
     ],
     [
       "TGTX",
-      0.25,
+      0.27,
       "US"
     ],
     [
-      "Federal Signal Corp.",
-      0.24,
+      "MXL",
+      0.27,
       "US"
     ],
     [
-      "MYRG",
-      0.24,
+      "JXN",
+      0.26,
       "US"
     ],
     [
-      "JBTM",
-      0.24,
+      "PBF",
+      0.26,
       "US"
     ],
     [
       "PCVX",
-      0.24,
+      0.25,
+      "US"
+    ],
+    [
+      "OSCR",
+      0.25,
       "US"
     ],
     [
       "HQY",
+      0.25,
+      "US"
+    ],
+    [
+      "SLAB",
+      0.25,
+      "US"
+    ],
+    [
+      "PRAX",
+      0.25,
+      "US"
+    ],
+    [
+      "ACA",
       0.24,
       "US"
+    ],
+    [
+      "RIOT",
+      0.24,
+      "US"
+    ],
+    [
+      "ZETA",
+      0.24,
+      "US"
+    ],
+    [
+      "PLXS",
+      0.24,
+      "US"
+    ],
+    [
+      "SNEX",
+      0.24,
+      "US"
+    ],
+    [
+      "SSRM",
+      0.24,
+      "CA"
     ],
     [
       "ZWS",
@@ -193,12 +198,42 @@
       "US"
     ],
     [
-      "KGS",
+      "CMC",
+      0.24,
+      "US"
+    ],
+    [
+      "ESE",
+      0.24,
+      "US"
+    ],
+    [
+      "KYMR",
       0.23,
       "US"
     ],
     [
-      "PTGX",
+      "TRNO",
+      0.23,
+      "US"
+    ],
+    [
+      "SYRE",
+      0.23,
+      "US"
+    ],
+    [
+      "Alkermes plc",
+      0.23,
+      "IE"
+    ],
+    [
+      "ENS",
+      0.23,
+      "US"
+    ],
+    [
+      "FSS",
       0.23,
       "US"
     ],
@@ -208,151 +243,115 @@
       "US"
     ],
     [
-      "Hims & Hers Health, Inc.",
+      "QLYS",
       0.23,
       "US"
     ],
     [
-      "LUMN",
+      "MATX",
       0.23,
       "US"
     ],
     [
-      "IDCC",
-      0.23,
-      "US"
-    ],
-    [
-      "EAT",
-      0.23,
-      "US"
-    ],
-    [
-      "SLAB",
+      "NPO",
       0.22,
       "US"
     ],
     [
-      "Lantheus Holdings, Inc.",
+      "COMP",
       0.22,
       "US"
     ],
     [
-      "Arcosa, Inc.",
+      "LNTH",
       0.22,
       "US"
     ],
     [
-      "Kymera Therapeutics, Inc.",
+      "VSXY",
       0.22,
       "US"
     ],
     [
-      "VLY",
+      "TXNM",
       0.22,
       "US"
     ],
     [
-      "AROC",
+      "HIMS",
       0.22,
       "US"
     ],
     [
-      "CMC",
-      0.22,
+      "CVLT",
+      0.21,
       "US"
     ],
     [
-      "GVA",
-      0.22,
+      "LGND",
+      0.21,
+      "US"
+    ],
+    [
+      "LTH",
+      0.21,
       "US"
     ],
     [
       "MAC",
-      0.22,
-      "US"
-    ],
-    [
-      "KLIC",
       0.21,
       "US"
     ],
     [
-      "Terreno Realty Corp.",
+      "VLY",
       0.21,
       "US"
     ],
     [
-      "Mercury Systems, Inc.",
-      0.21,
-      "US"
-    ],
-    [
-      "OSCR",
-      0.21,
-      "US"
-    ],
-    [
-      "Glacier Bancorp, Inc.",
-      0.21,
-      "US"
-    ],
-    [
-      "ORA",
-      0.21,
-      "US"
-    ],
-    [
-      "ACM Research, Inc.",
-      0.21,
-      "US"
-    ],
-    [
-      "Taylor Morrison Home Corp.",
-      0.21,
+      "QBTS",
+      0.2,
       "US"
     ]
   ],
-  "top10": 20.1,
+  "top10": 15.4,
   "countries": {
-    "US": 109.5,
+    "US": 104.3,
+    "BM": 1.6,
     "CA": 1.6,
-    "BM": 1.3,
-    "KY": 0.9,
-    "GB": 0.6,
-    "IE": 0.5,
-    "IL": 0.4,
-    "MH": 0.4,
-    "CH": 0.3,
-    "VG": 0.3,
-    "PR": 0.2,
+    "KY": 0.8,
+    "MH": 0.6,
+    "GB": 0.5,
+    "IL": 0.5,
+    "IE": 0.4,
+    "CH": 0.4,
+    "PR": 0.3,
+    "VG": 0.2,
     "JE": 0.2,
     "GG": 0.1,
     "FR": 0.1,
-    "BS": 0.1,
     "LU": 0.1,
+    "BS": 0.1,
     "PA": 0.1,
-    "NL": 0.1,
-    "SG": 0,
+    "NL": 0,
     "BE": 0,
     "IM": 0,
     "GI": 0
   },
   "sectors": {
-    "Other": 41.1,
-    "Cash & other": 17,
-    "Health Care": 11.3,
-    "Financials": 10.6,
-    "Industrials": 9.1,
-    "Technology": 8.8,
-    "Consumer Discretionary": 7,
-    "Materials": 3.9,
-    "Energy": 2.6,
-    "Real Estate": 2.5,
-    "Communication": 1.2,
-    "Utilities": 1,
-    "Consumer Staples": 0.8,
-    "Funds & other": 0
+    "Health Care": 16.9,
+    "Other": 15.7,
+    "Financials": 14,
+    "Cash & other": 12.6,
+    "Industrials": 12.4,
+    "Technology": 12.3,
+    "Consumer Discretionary": 8.2,
+    "Materials": 5.3,
+    "Real Estate": 5.1,
+    "Energy": 3.9,
+    "Utilities": 2.2,
+    "Communication": 1.6,
+    "Consumer Staples": 1.4,
+    "Funds & other": 0.1
   },
-  "covered": 116.8
+  "covered": 111.9
 }

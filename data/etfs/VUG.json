@@ -4,182 +4,157 @@
   "index": "CRSP US Large Cap Growth",
   "series": "S000002842",
   "cik": "0000036405",
-  "acc": "0000036405-26-000474",
-  "filed": "2026-08-28",
-  "url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000474/",
+  "acc": "0000036405-26-000654",
+  "filed": "2026-11-27",
+  "url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000654/",
   "source": "SEC Form N-PORT",
-  "period": "2026-06-30",
-  "netAssets": 379290306499.55,
-  "count": 152,
+  "period": "2026-09-30",
+  "netAssets": 392158410326.27,
+  "count": 138,
   "top": [
     [
       "NVDA",
-      12.63,
+      13.48,
       "US"
     ],
     [
       "AAPL",
-      11.67,
+      12.5,
       "US"
     ],
     [
       "MSFT",
-      7.61,
+      9.74,
       "US"
     ],
     [
       "GOOGL",
-      5.76,
-      "US"
-    ],
-    [
-      "GOOG",
-      4.53,
-      "US"
-    ],
-    [
-      "AMZN",
-      4.47,
+      5.16,
       "US"
     ],
     [
       "AVGO",
-      4.28,
+      4.34,
+      "US"
+    ],
+    [
+      "AMZN",
+      4.26,
       "US"
     ],
     [
       "META",
-      3.41,
+      4.23,
       "US"
     ],
     [
-      "TSLA",
-      3.27,
-      "US"
-    ],
-    [
-      "LLY",
-      2.81,
+      "GOOG",
+      4.09,
       "US"
     ],
     [
       "AMD",
-      2.62,
+      2.66,
       "US"
     ],
     [
-      "AMAT",
-      1.6,
+      "TSLA",
+      2.65,
+      "US"
+    ],
+    [
+      "LLY",
+      2.6,
       "US"
     ],
     [
       "V",
-      1.54,
-      "US"
-    ],
-    [
-      "LRCX",
-      1.51,
-      "US"
-    ],
-    [
-      "COST",
-      1.15,
-      "US"
-    ],
-    [
-      "MA",
-      1.13,
-      "US"
-    ],
-    [
-      "KLAC",
-      1.1,
-      "US"
-    ],
-    [
-      "SNDK",
-      0.94,
-      "US"
-    ],
-    [
-      "GEV",
-      0.89,
-      "US"
-    ],
-    [
-      "NFLX",
-      0.84,
+      1.59,
       "US"
     ],
     [
       "INTC",
-      0.79,
+      1.45,
       "US"
     ],
     [
-      "PANW",
-      0.78,
+      "MA",
+      1.16,
       "US"
     ],
     [
-      "MRVL",
-      0.75,
+      "LRCX",
+      1.11,
       "US"
     ],
     [
       "PLTR",
-      0.71,
+      1.1,
       "US"
     ],
     [
-      "ORCL",
-      0.71,
+      "AMAT",
+      1.1,
       "US"
     ],
     [
-      "WDC",
-      0.62,
+      "COST",
+      1.09,
       "US"
     ],
     [
-      "APH",
-      0.61,
+      "PANW",
+      0.88,
       "US"
     ],
     [
-      "STX",
-      0.61,
-      "US"
-    ],
-    [
-      "GE",
-      0.55,
-      "US"
-    ],
-    [
-      "MCD",
-      0.54,
+      "NFLX",
+      0.78,
       "US"
     ],
     [
       "CRWD",
-      0.53,
+      0.71,
+      "US"
+    ],
+    [
+      "KLAC",
+      0.7,
+      "US"
+    ],
+    [
+      "SNDK",
+      0.7,
+      "US"
+    ],
+    [
+      "GEV",
+      0.69,
+      "US"
+    ],
+    [
+      "ORCL",
+      0.65,
+      "US"
+    ],
+    [
+      "MRVL",
+      0.64,
       "US"
     ],
     [
       "ANET",
-      0.52,
+      0.6,
       "US"
     ],
     [
-      "BA",
-      0.48,
+      "STX",
+      0.58,
       "US"
     ],
     [
-      "TJX",
-      0.48,
+      "APH",
+      0.57,
       "US"
     ],
     [
@@ -188,82 +163,117 @@
       "US"
     ],
     [
-      "APP",
+      "GE",
+      0.45,
+      "US"
+    ],
+    [
+      "WDC",
+      0.44,
+      "US"
+    ],
+    [
+      "TJX",
+      0.41,
+      "US"
+    ],
+    [
+      "BA",
       0.41,
       "US"
     ],
     [
       "ISRG",
-      0.4,
-      "US"
-    ],
-    [
-      "BKNG",
-      0.4,
-      "US"
-    ],
-    [
-      "TXN",
-      0.39,
-      "US"
-    ],
-    [
-      "VRT",
-      0.37,
-      "US"
-    ],
-    [
-      "VRTX",
-      0.36,
-      "US"
-    ],
-    [
-      "SBUX",
-      0.34,
-      "US"
-    ],
-    [
-      "PWR",
-      0.31,
-      "US"
-    ],
-    [
-      "HWM",
-      0.31,
-      "US"
-    ],
-    [
-      "CDNS",
-      0.3,
+      0.41,
       "US"
     ],
     [
       "NOW",
+      0.39,
+      "US"
+    ],
+    [
+      "VRTX",
+      0.37,
+      "US"
+    ],
+    [
+      "TXN",
+      0.36,
+      "US"
+    ],
+    [
+      "BKNG",
+      0.34,
+      "US"
+    ],
+    [
+      "GLW",
+      0.34,
+      "US"
+    ],
+    [
+      "NET",
+      0.33,
+      "US"
+    ],
+    [
+      "FTNT",
+      0.32,
+      "US"
+    ],
+    [
+      "SNOW",
+      0.32,
+      "US"
+    ],
+    [
+      "SBUX",
       0.3,
       "US"
     ],
     [
       "EQIX",
-      0.3,
-      "US"
-    ],
-    [
-      "GLW",
-      0.3,
-      "US"
-    ],
-    [
-      "SPCX",
       0.29,
       "US"
     ],
     [
-      "FTNT",
+      "PWR",
       0.28,
       "US"
     ],
     [
       "DDOG",
+      0.27,
+      "US"
+    ],
+    [
+      "CDNS",
+      0.27,
+      "US"
+    ],
+    [
+      "VRT",
+      0.27,
+      "US"
+    ],
+    [
+      "SPCX",
+      0.26,
+      "US"
+    ],
+    [
+      "HWM",
+      0.26,
+      "US"
+    ],
+    [
+      "HOOD",
+      0.26,
+      "US"
+    ],
+    [
+      "LITE",
       0.26,
       "US"
     ],
@@ -273,65 +283,55 @@
       "US"
     ],
     [
-      "SNOW",
-      0.25,
-      "US"
-    ],
-    [
-      "BE",
+      "APP",
       0.24,
       "US"
     ],
     [
-      "HOOD",
+      "MCD",
+      0.24,
+      "US"
+    ],
+    [
+      "DELL",
       0.23,
       "US"
     ],
     [
-      "NET",
+      "BE",
       0.23,
       "US"
     ],
     [
       "MAR",
-      0.23,
+      0.22,
       "US"
     ],
     [
-      "COHR",
-      0.23,
-      "US"
-    ],
-    [
-      "TER",
-      0.23,
-      "US"
-    ],
-    [
-      "ORLY",
-      0.23,
+      "MSI",
+      0.22,
       "US"
     ]
   ],
-  "top10": 60.4,
+  "top10": 63.1,
   "countries": {
-    "US": 100.3,
+    "US": 100.1,
     "N/A": 0
   },
   "sectors": {
-    "Technology": 57.1,
-    "Communication": 14.8,
-    "Consumer Discretionary": 11.5,
-    "Health Care": 4.6,
-    "Industrials": 4.2,
-    "Financials": 3.8,
-    "Consumer Staples": 1.6,
+    "Technology": 60.6,
+    "Communication": 14.5,
+    "Consumer Discretionary": 10,
+    "Health Care": 4.1,
+    "Financials": 3.9,
+    "Industrials": 3.1,
+    "Consumer Staples": 1.5,
     "Real Estate": 0.9,
     "Materials": 0.8,
-    "Cash & other": 0.3,
     "Energy": 0.2,
-    "Other": 0.2,
-    "Utilities": 0.2
+    "Utilities": 0.2,
+    "Cash & other": 0.2,
+    "Other": 0.1
   },
-  "covered": 100.3
+  "covered": 100.1
 }

@@ -4,211 +4,201 @@
   "index": "Nasdaq-100",
   "series": "S000101292",
   "cik": "0001067839",
-  "acc": "0001067839-26-000030",
-  "filed": "2026-08-28",
-  "url": "https://www.sec.gov/Archives/edgar/data/1067839/000106783926000030/",
+  "acc": "0001067839-26-000035",
+  "filed": "2026-11-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/1067839/000106783926000035/",
   "source": "SEC Form N-PORT",
-  "period": "2026-06-30",
-  "netAssets": 490103179941.66,
-  "count": 105,
+  "period": "2026-09-30",
+  "netAssets": 498945995904,
+  "count": 104,
   "top": [
     [
       "NVDA",
-      7.6,
+      8.35,
       "US"
     ],
     [
       "AAPL",
-      6.67,
-      "US"
-    ],
-    [
-      "MU",
-      5.64,
+      7.37,
       "US"
     ],
     [
       "MSFT",
-      4.35,
+      5.78,
+      "US"
+    ],
+    [
+      "MU",
+      5.04,
       "US"
     ],
     [
       "AMD",
-      4.1,
+      4.18,
       "US"
     ],
     [
       "AMZN",
-      4.02,
-      "US"
-    ],
-    [
-      "TSLA",
-      3.3,
-      "US"
-    ],
-    [
-      "GOOGL",
-      3.27,
-      "US"
-    ],
-    [
-      "INTC",
-      3.04,
-      "US"
-    ],
-    [
-      "GOOG",
-      3.02,
-      "US"
-    ],
-    [
-      "AVGO",
-      2.81,
+      4.08,
       "US"
     ],
     [
       "META",
-      2.62,
+      3.27,
       "US"
     ],
     [
-      "AMAT",
-      2.49,
+      "GOOGL",
+      3.06,
+      "US"
+    ],
+    [
+      "GOOG",
+      2.86,
+      "US"
+    ],
+    [
+      "TSLA",
+      2.83,
+      "US"
+    ],
+    [
+      "SPCX",
+      2.71,
+      "US"
+    ],
+    [
+      "INTC",
+      2.64,
+      "US"
+    ],
+    [
+      "AVGO",
+      2.53,
       "US"
     ],
     [
       "WMT",
-      2.39,
-      "US"
-    ],
-    [
-      "LRCX",
-      2.35,
-      "US"
-    ],
-    [
-      "CSCO",
-      2.01,
-      "US"
-    ],
-    [
-      "COST",
-      1.8,
-      "US"
-    ],
-    [
-      "KLAC",
-      1.71,
-      "US"
-    ],
-    [
-      "SNDK",
-      1.46,
-      "US"
-    ],
-    [
-      "NFLX",
-      1.3,
-      "US"
-    ],
-    [
-      "PANW",
-      1.21,
-      "US"
-    ],
-    [
-      "TXN",
-      1.17,
+      2.12,
       "US"
     ],
     [
       "PLTR",
-      1.16,
+      1.8,
       "US"
     ],
     [
-      "MRVL",
-      1.13,
+      "CSCO",
+      1.78,
       "US"
     ],
     [
-      "LIN",
-      1.04,
-      "IE"
-    ],
-    [
-      "WDC",
-      0.95,
+      "LRCX",
+      1.72,
       "US"
     ],
     [
-      "STX",
-      0.94,
-      "IE"
-    ],
-    [
-      "AMGN",
-      0.85,
+      "AMAT",
+      1.7,
       "US"
     ],
     [
-      "QCOM",
-      0.84,
+      "COST",
+      1.69,
+      "US"
+    ],
+    [
+      "PANW",
+      1.36,
+      "US"
+    ],
+    [
+      "NFLX",
+      1.21,
       "US"
     ],
     [
       "CRWD",
-      0.84,
+      1.13,
+      "US"
+    ],
+    [
+      "TXN",
+      1.07,
+      "US"
+    ],
+    [
+      "SNDK",
+      1.07,
+      "US"
+    ],
+    [
+      "KLAC",
+      1.07,
+      "US"
+    ],
+    [
+      "MRVL",
+      0.97,
+      "US"
+    ],
+    [
+      "AMGN",
+      0.95,
+      "US"
+    ],
+    [
+      "LIN",
+      0.92,
+      "IE"
+    ],
+    [
+      "STX",
+      0.88,
+      "IE"
+    ],
+    [
+      "QCOM",
+      0.81,
       "US"
     ],
     [
       "ADI",
-      0.84,
-      "US"
-    ],
-    [
-      "PEP",
       0.8,
       "US"
     ],
     [
-      "ASML",
-      0.79,
-      "NL"
-    ],
-    [
-      "TMUS",
-      0.79,
-      "US"
-    ],
-    [
-      "APP",
-      0.68,
-      "US"
-    ],
-    [
       "GILD",
-      0.68,
-      "US"
-    ],
-    [
-      "ARM",
-      0.65,
-      "GB"
-    ],
-    [
-      "ISRG",
-      0.61,
+      0.77,
       "US"
     ],
     [
       "SHOP",
-      0.6,
+      0.75,
       "CA"
     ],
     [
-      "BKNG",
+      "TMUS",
+      0.73,
+      "US"
+    ],
+    [
+      "PEP",
+      0.72,
+      "US"
+    ],
+    [
+      "ASML",
+      0.71,
+      "NL"
+    ],
+    [
+      "WDC",
+      0.69,
+      "US"
+    ],
+    [
+      "ISRG",
       0.6,
       "US"
     ],
@@ -218,52 +208,62 @@
       "US"
     ],
     [
-      "SBUX",
-      0.5,
-      "US"
-    ],
-    [
       "FTNT",
-      0.49,
+      0.55,
       "US"
     ],
     [
-      "CDNS",
+      "ARM",
+      0.53,
+      "GB"
+    ],
+    [
+      "BKNG",
+      0.51,
+      "US"
+    ],
+    [
+      "Invesco Private Prime Fund",
+      0.46,
+      "US"
+    ],
+    [
+      "SBUX",
       0.45,
       "US"
     ],
     [
-      "MAR",
-      0.42,
-      "US"
-    ],
-    [
-      "MNST",
-      0.41,
-      "US"
-    ],
-    [
-      "CEG",
-      0.39,
-      "US"
-    ],
-    [
       "ADP",
+      0.43,
+      "US"
+    ],
+    [
+      "ADBE",
+      0.4,
+      "US"
+    ],
+    [
+      "MAR",
       0.39,
-      "US"
-    ],
-    [
-      "CSX",
-      0.38,
-      "US"
-    ],
-    [
-      "CMCSA",
-      0.38,
       "US"
     ],
     [
       "DDOG",
+      0.38,
+      "US"
+    ],
+    [
+      "CDNS",
+      0.38,
+      "US"
+    ],
+    [
+      "CEG",
+      0.38,
+      "US"
+    ],
+    [
+      "APP",
       0.37,
       "US"
     ],
@@ -273,69 +273,68 @@
       "US"
     ],
     [
+      "LITE",
+      0.36,
+      "US"
+    ],
+    [
+      "CSX",
+      0.36,
+      "US"
+    ],
+    [
       "SNPS",
-      0.37,
+      0.35,
       "US"
     ],
     [
-      "ADBE",
-      0.36,
+      "MNST",
+      0.34,
       "US"
     ],
     [
-      "ALAB",
-      0.36,
-      "US"
-    ],
-    [
-      "ORLY",
+      "CTAS",
       0.33,
       "US"
     ],
     [
-      "DASH",
+      "WBD",
       0.33,
       "US"
     ],
     [
-      "TER",
-      0.33,
-      "US"
-    ],
-    [
-      "AEP",
+      "CMCSA",
       0.32,
       "US"
     ],
     [
-      "MDLZ",
+      "REGN",
       0.32,
       "US"
     ]
   ],
-  "top10": 45,
+  "top10": 46.8,
   "countries": {
-    "US": 94.9,
-    "IE": 2,
-    "NL": 1.6,
-    "GB": 0.8,
-    "CA": 0.7,
-    "KY": 0.2,
-    "N/A": 0
+    "US": 95.5,
+    "IE": 1.8,
+    "NL": 1.4,
+    "CA": 0.9,
+    "GB": 0.7,
+    "KY": 0.2
   },
   "sectors": {
-    "Technology": 58.3,
-    "Communication": 12,
-    "Consumer Discretionary": 10.7,
-    "Industrials": 6.1,
-    "Consumer Staples": 6,
-    "Health Care": 3.6,
-    "Utilities": 1.1,
-    "Materials": 1,
-    "Other": 0.6,
-    "Cash & other": 0.4,
-    "Financials": 0.3,
-    "Energy": 0.2
+    "Technology": 60.6,
+    "Communication": 12.1,
+    "Consumer Discretionary": 10,
+    "Consumer Staples": 5.4,
+    "Industrials": 5.2,
+    "Health Care": 3.8,
+    "Utilities": 1,
+    "Materials": 0.9,
+    "Cash & other": 0.6,
+    "Financials": 0.4,
+    "Energy": 0.2,
+    "Other": 0.2
   },
-  "covered": 100.3
+  "covered": 100.5
 }
