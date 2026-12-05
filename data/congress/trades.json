@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:47:57.957Z",
+  "updatedAt": "2026-12-05T20:27:18.935Z",
   "since": "2026-04-01",
   "checks": {
     "house": {
@@ -474,9 +474,58 @@
     "H20037958",
     "H20037954",
     "H20037956",
-    "H20035601"
+    "H20035601",
+    "S/search/view/ptr/79f071aa-f042-4d52-b525-8ebc5808d09c/"
   ],
   "trades": [
+    {
+      "id": "S79f071aa-f042-4d52-b525-8ebc5808d09c-1",
+      "chamber": "Senate",
+      "member": "Tim Sheehy",
+      "bioguide": "S001232",
+      "party": "Republican",
+      "state": "MT",
+      "district": null,
+      "filed": "2026-12-04",
+      "source": "https://efdsearch.senate.gov/search/view/ptr/79f071aa-f042-4d52-b525-8ebc5808d09c/",
+      "ticker": null,
+      "asset": "ElementCompany LLC – WCAS XIV Co-Investors LLC – Primary Care Parent II, LLC Company: Primary Care Parent II, LLC (Louisville, KY) Description: Joint Venture Healthcare Provider",
+      "assetType": "ST",
+      "type": "sell",
+      "partial": false,
+      "date": "2026-10-20",
+      "amount": {
+        "label": "$1,001 – $15,000",
+        "low": 1001,
+        "high": 15000,
+        "mid": 8000.5
+      },
+      "owner": "Self"
+    },
+    {
+      "id": "S79f071aa-f042-4d52-b525-8ebc5808d09c-0",
+      "chamber": "Senate",
+      "member": "Tim Sheehy",
+      "bioguide": "S001232",
+      "party": "Republican",
+      "state": "MT",
+      "district": null,
+      "filed": "2026-12-04",
+      "source": "https://efdsearch.senate.gov/search/view/ptr/79f071aa-f042-4d52-b525-8ebc5808d09c/",
+      "ticker": null,
+      "asset": "ElementCompany LLC – WCAS XIV Co-Investors LLC – Select Medical Company: Select Medical (Mechanicsburg, PA) Description: Healthcare Facilities",
+      "assetType": "ST",
+      "type": "buy",
+      "partial": false,
+      "date": "2026-06-30",
+      "amount": {
+        "label": "$1,001 – $15,000",
+        "low": 1001,
+        "high": 15000,
+        "mid": 8000.5
+      },
+      "owner": "Self"
+    },
     {
       "id": "H20037952-0",
       "chamber": "House",
