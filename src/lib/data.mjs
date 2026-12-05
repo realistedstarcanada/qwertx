@@ -7,6 +7,14 @@ import { loadTrump } from './trump.mjs';
 import { buildCalendar } from './calendar.mjs';
 import { loadPeople } from './people.mjs';
 
+// A holding with no ticker shows a short name instead: "Electronic Arts", "Johnson & Johnson", not "Electronic" or "Johnson".
+function shortLabel(name) {
+  const w = String(name || '').split(/\s+/).filter(Boolean);
+  const n = w[1] === '&' || w[1] === 'and' ? 3 : 2;
+  const out = w.slice(0, n).join(' ');
+  return out.length > 22 ? w[0] : out;
+}
+
 const readJSON = (f, fb = null) => {
   try {
     return JSON.parse(fs.readFileSync(f, 'utf8'));
@@ -71,7 +79,7 @@ export function loadData({ root, dataDir, configPath }) {
         ...h,
         rank: i + 1,
         name: nameFor(h),
-        label: h.ticker || nameFor(h).split(' ')[0],
+        label: h.ticker || shortLabel(nameFor(h)),
         sector: sectorFor(h),
         w: h.weight * 100,
         act,
@@ -79,7 +87,7 @@ export function loadData({ root, dataDir, configPath }) {
         issuer: issuerKey(h),
       };
     });
-    const sold = (p.sold || []).map((h) => ({ ...h, name: nameFor(h), label: h.ticker || nameFor(h).split(' ')[0], issuer: issuerKey(h) }));
+    const sold = (p.sold || []).map((h) => ({ ...h, name: nameFor(h), label: h.ticker || shortLabel(nameFor(h)), issuer: issuerKey(h) }));
     const ws = holdings.map((h) => h.weight);
     const top10 = ws.slice(0, 10).reduce((a, b) => a + b, 0) * 100;
     const effN = 1 / ws.reduce((a, w) => a + w * w, 0);
