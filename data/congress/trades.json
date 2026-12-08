@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T01:57:24.574Z",
+  "updatedAt": "2026-12-08T23:31:58.272Z",
   "since": "2026-04-01",
   "checks": {
     "house": {
-      "at": "2026-12-08T01:57:24.574Z",
-      "docs": 3,
-      "complete": 3,
+      "at": "2026-12-08T23:31:58.272Z",
+      "docs": 2,
+      "complete": 2,
       "incomplete": []
     }
   },
@@ -479,7 +479,9 @@
     "H20037960",
     "H20037961",
     "H20035057",
-    "S/search/view/ptr/66d86a8b-53af-49e8-b99d-95da7b3bdbe6/"
+    "S/search/view/ptr/66d86a8b-53af-49e8-b99d-95da7b3bdbe6/",
+    "H20037942",
+    "H20037987"
   ],
   "trades": [
     {
@@ -553,6 +555,110 @@
         "mid": 8000.5
       },
       "owner": "Joint"
+    },
+    {
+      "id": "H20037942-0",
+      "chamber": "House",
+      "member": "Daniel S. Goldman",
+      "bioguide": "G000599",
+      "party": "Democrat",
+      "state": "NY",
+      "district": "10",
+      "filed": "2026-12-07",
+      "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf",
+      "ticker": "TBLA",
+      "assetType": "ST",
+      "asset": "Taboola.com Ltd. - Ordinary Shares (TBLA)",
+      "type": "sell",
+      "partial": false,
+      "date": "2026-11-16",
+      "notified": "2026-11-16",
+      "amount": {
+        "label": "$1,001 – $15,000",
+        "low": 1001,
+        "high": 15000,
+        "mid": 8000.5
+      },
+      "owner": "Self",
+      "company": "Taboola.com Ltd."
+    },
+    {
+      "id": "H20037987-1",
+      "chamber": "House",
+      "member": "Carol D. Miller",
+      "bioguide": "M001205",
+      "party": "Republican",
+      "state": "WV",
+      "district": "01",
+      "filed": "2026-12-07",
+      "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+      "ticker": "CVX",
+      "assetType": "ST",
+      "asset": "Chevron Corporation Common Stock (CVX)",
+      "type": "sell",
+      "partial": true,
+      "date": "2026-11-02",
+      "notified": "2026-11-02",
+      "amount": {
+        "label": "$15,001 – $50,000",
+        "low": 15001,
+        "high": 50000,
+        "mid": 32500.5
+      },
+      "owner": "SP",
+      "company": "CHEVRON CORP"
+    },
+    {
+      "id": "H20037987-2",
+      "chamber": "House",
+      "member": "Carol D. Miller",
+      "bioguide": "M001205",
+      "party": "Republican",
+      "state": "WV",
+      "district": "01",
+      "filed": "2026-12-07",
+      "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+      "ticker": "EOG",
+      "assetType": "ST",
+      "asset": "EOG Resources, Inc. Common Stock (EOG)",
+      "type": "sell",
+      "partial": true,
+      "date": "2026-11-02",
+      "notified": "2026-11-02",
+      "amount": {
+        "label": "$1,001 – $15,000",
+        "low": 1001,
+        "high": 15000,
+        "mid": 8000.5
+      },
+      "owner": "SP",
+      "company": "EOG RESOURCES INC"
+    },
+    {
+      "id": "H20037987-3",
+      "chamber": "House",
+      "member": "Carol D. Miller",
+      "bioguide": "M001205",
+      "party": "Republican",
+      "state": "WV",
+      "district": "01",
+      "filed": "2026-12-07",
+      "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+      "ticker": "SPGI",
+      "assetType": "ST",
+      "asset": "S&P Global Inc. Common Stock (SPGI)",
+      "type": "buy",
+      "partial": false,
+      "date": "2026-11-02",
+      "notified": "2026-11-02",
+      "amount": {
+        "label": "$15,001 – $50,000",
+        "low": 15001,
+        "high": 50000,
+        "mid": 32500.5
+      },
+      "owner": "SP",
+      "company": "S&P Global Inc."
     },
     {
       "id": "H20037960-0",
