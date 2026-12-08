@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:15:36.579Z",
+  "updatedAt": "2026-12-08T23:48:36.939Z",
   "econ": [
     {
       "id": "1001661392401",
@@ -14635,6 +14635,19 @@
     },
     {
       "date": "2026-11-04",
+      "ticker": "TBLA",
+      "name": "Taboola.com Ltd.",
+      "time": "",
+      "marketCap": 527221120,
+      "quarter": "Sep/2026",
+      "epsForecast": 0.1,
+      "estimates": 1,
+      "lastYearEps": null,
+      "eps": 0.09,
+      "surprise": -10
+    },
+    {
+      "date": "2026-11-04",
       "ticker": "SD",
       "name": "SandRidge Energy, Inc.",
       "time": "",
@@ -20036,7 +20049,7 @@
       "marketCap": 58451176,
       "quarter": "Sep/2026",
       "epsForecast": null,
-      "estimates": null,
+      "estimates": 2,
       "lastYearEps": -0.8,
       "eps": null,
       "surprise": null
@@ -20205,7 +20218,7 @@
       "marketCap": 49409835000,
       "quarter": "Oct/2026",
       "epsForecast": null,
-      "estimates": 1,
+      "estimates": null,
       "lastYearEps": 1.33,
       "eps": null,
       "surprise": null
@@ -20608,7 +20621,7 @@
       "marketCap": 1741092420000,
       "quarter": "Dec/2026",
       "epsForecast": 0.31,
-      "estimates": 7,
+      "estimates": 6,
       "lastYearEps": null,
       "eps": null,
       "surprise": null
@@ -21895,7 +21908,7 @@
       "marketCap": 51796660000,
       "quarter": "Dec/2026",
       "epsForecast": 2.13,
-      "estimates": 5,
+      "estimates": 4,
       "lastYearEps": null,
       "eps": null,
       "surprise": null
@@ -22012,7 +22025,7 @@
       "marketCap": 22182176800,
       "quarter": "Dec/2026",
       "epsForecast": 0.22,
-      "estimates": 5,
+      "estimates": 4,
       "lastYearEps": null,
       "eps": null,
       "surprise": null
@@ -22857,7 +22870,7 @@
       "marketCap": 10608566300,
       "quarter": "Dec/2026",
       "epsForecast": null,
-      "estimates": 2,
+      "estimates": null,
       "lastYearEps": 2.63,
       "eps": null,
       "surprise": null
@@ -23690,12 +23703,12 @@
     "BE": {
       "date": null,
       "raw": "Earnings announcement* for BE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MICC": {
       "date": null,
       "raw": "Earnings announcement* for MICC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SNX": {
       "date": "2027-01-14",
@@ -23720,7 +23733,7 @@
     "RCI": {
       "date": null,
       "raw": "Earnings announcement* for RCI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "WSBC": {
       "date": "2027-01-26",
@@ -23730,12 +23743,12 @@
     "TYG": {
       "date": null,
       "raw": "Earnings announcement* for TYG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "NOKBF": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "T": {
       "date": null,
@@ -23765,17 +23778,17 @@
     "WUXIF": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BCPC": {
       "date": null,
       "raw": "Earnings announcement* for BCPC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "COCO": {
       "date": null,
       "raw": "Earnings announcement* for COCO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CACI": {
       "date": null,
@@ -23790,7 +23803,7 @@
     "HON": {
       "date": null,
       "raw": "Earnings announcement* for HON:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "IBM": {
       "date": null,
@@ -23805,27 +23818,27 @@
     "CECO": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "FSV": {
       "date": null,
       "raw": "Earnings announcement* for FSV:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CCI": {
       "date": null,
       "raw": "Earnings announcement* for CCI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SKHY": {
       "date": null,
       "raw": "Earnings announcement* for SKHY:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "EA": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PKG": {
       "date": "2027-01-26",
@@ -23840,17 +23853,17 @@
     "TSCO": {
       "date": null,
       "raw": "Earnings announcement* for TSCO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MFP": {
       "date": null,
       "raw": "Earnings announcement* for MFP:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CRNX": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GBCI": {
       "date": null,
@@ -23860,12 +23873,12 @@
     "PSKY": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ABCB": {
       "date": null,
       "raw": "Earnings announcement* for ABCB:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SF": {
       "date": null,
@@ -23875,12 +23888,12 @@
     "GEM": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "COLPAL": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TRV": {
       "date": null,
@@ -23890,7 +23903,7 @@
     "DGX": {
       "date": null,
       "raw": "Earnings announcement* for DGX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "USB": {
       "date": null,
@@ -23900,17 +23913,17 @@
     "GOOGM": {
       "date": null,
       "raw": "Earnings announcement* for GOOGM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GOOGN": {
       "date": null,
       "raw": "Earnings announcement* for GOOGN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GTLS": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ALK": {
       "date": null,
@@ -23935,7 +23948,7 @@
     "RELX": {
       "date": null,
       "raw": "Earnings announcement* for RELX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "INFY": {
       "date": null,
@@ -23960,47 +23973,47 @@
     "DOW": {
       "date": null,
       "raw": "Earnings announcement* for DOW:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "WBA": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "FMAO": {
       "date": null,
       "raw": "Earnings announcement* for FMAO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SNN": {
       "date": null,
       "raw": "Earnings announcement* for SNN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "RIO": {
       "date": null,
       "raw": "Earnings announcement* for RIO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PSO": {
       "date": null,
       "raw": "Earnings announcement* for PSO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CCEP": {
       "date": null,
       "raw": "Earnings announcement* for CCEP:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BTI": {
       "date": null,
       "raw": "Earnings announcement* for BTI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ARGX": {
       "date": null,
       "raw": "Earnings announcement* for ARGX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "STLD": {
       "date": null,
@@ -24010,12 +24023,12 @@
     "SNA": {
       "date": null,
       "raw": "Earnings announcement* for SNA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "POOL": {
       "date": null,
       "raw": "Earnings announcement* for POOL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PNC": {
       "date": null,
@@ -24025,7 +24038,7 @@
     "OMC": {
       "date": null,
       "raw": "Earnings announcement* for OMC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "NOC": {
       "date": null,
@@ -24060,12 +24073,12 @@
     "HAS": {
       "date": null,
       "raw": "Earnings announcement* for HAS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GL": {
       "date": null,
       "raw": "Earnings announcement* for GL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CAG": {
       "date": null,
@@ -24080,77 +24093,77 @@
     "AVB": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "HONAV": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SPSM": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "NTDOY": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ADC": {
       "date": null,
       "raw": "Earnings announcement* for ADC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "NSRGY": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "NVZMY": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BRCM": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CBZ": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SFTBF": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TCBI": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AJINF": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BNPQF": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TOELF": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TCNNF": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "LUV": {
       "date": null,
@@ -24170,102 +24183,102 @@
     "RNMBF": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GEHCV": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TPH": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "THLEF": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "REXR": {
       "date": null,
       "raw": "Earnings announcement* for REXR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "IHG": {
       "date": null,
       "raw": "Earnings announcement* for IHG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "RYCEY": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "IFNNY": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "VLY": {
       "date": null,
       "raw": "Earnings announcement* for VLY:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CODI": {
       "date": null,
       "raw": "Earnings announcement* for CODI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SOUHY": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "WTSHF": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "WDS": {
       "date": null,
       "raw": "Earnings announcement* for WDS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SFGYY": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "HOLX": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SSNC": {
       "date": null,
       "raw": "Earnings announcement* for SSNC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SNEJF": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "HESAF": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "LBRDK": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ENBP": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "FULT": {
       "date": null,
@@ -24275,12 +24288,12 @@
     "UHALB": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "XNGSY": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "COLB": {
       "date": null,
@@ -24290,17 +24303,17 @@
     "BABAF": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SQ": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "DBRG": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CATY": {
       "date": null,
@@ -24310,7 +24323,7 @@
     "EXAS": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PLD": {
       "date": null,
@@ -24320,52 +24333,52 @@
     "SVRE": {
       "date": null,
       "raw": "Earnings announcement* for SVRE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "APCX": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MLPT": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BLSM": {
       "date": null,
       "raw": "Earnings announcement* for BLSM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "APLM": {
       "date": null,
       "raw": "Earnings announcement* for APLM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BBD": {
       "date": null,
       "raw": "Earnings announcement* for BBD:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GREE": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PSNY": {
       "date": null,
       "raw": "Earnings announcement* for PSNY:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AVBC": {
       "date": null,
       "raw": "Earnings announcement* for AVBC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BYRN": {
       "date": null,
       "raw": "Earnings announcement* for BYRN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CBKM": {
       "date": null,
@@ -24405,7 +24418,7 @@
     "MKTX": {
       "date": null,
       "raw": "Earnings announcement* for MKTX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "NUE": {
       "date": null,
@@ -24445,7 +24458,7 @@
     "CINF": {
       "date": null,
       "raw": "Earnings announcement* for CINF:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "VZ": {
       "date": null,
@@ -24455,32 +24468,32 @@
     "CDNS": {
       "date": null,
       "raw": "Earnings announcement* for CDNS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PARA": {
       "date": null,
       "raw": "Earnings announcement* for PARA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "WELL": {
       "date": null,
       "raw": "Earnings announcement* for WELL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PSA": {
       "date": null,
       "raw": "Earnings announcement* for PSA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PFG": {
       "date": null,
       "raw": "Earnings announcement* for PFG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "HIG": {
       "date": null,
       "raw": "Earnings announcement* for HIG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ARLP": {
       "date": null,
@@ -24680,7 +24693,7 @@
     "STAG": {
       "date": null,
       "raw": "Earnings announcement* for STAG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PPG": {
       "date": "2027-01-26",
@@ -24690,12 +24703,12 @@
     "CNP": {
       "date": null,
       "raw": "Earnings announcement* for CNP:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "OKE": {
       "date": null,
       "raw": "Earnings announcement* for OKE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CR": {
       "date": null,
@@ -24705,17 +24718,17 @@
     "NVS": {
       "date": null,
       "raw": "Earnings announcement* for NVS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "HUBB": {
       "date": null,
       "raw": "Earnings announcement* for HUBB:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "EQT": {
       "date": null,
       "raw": "Earnings announcement* for EQT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CMS": {
       "date": null,
@@ -24730,7 +24743,7 @@
     "ARCC": {
       "date": null,
       "raw": "Earnings announcement* for ARCC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "LOGI": {
       "date": "2027-01-26",
@@ -24740,12 +24753,12 @@
     "HSBC": {
       "date": null,
       "raw": "Earnings announcement* for HSBC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "UHS": {
       "date": null,
       "raw": "Earnings announcement* for UHS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BXP": {
       "date": "2027-01-26",
@@ -24755,47 +24768,47 @@
     "VTR": {
       "date": null,
       "raw": "Earnings announcement* for VTR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "RCL": {
       "date": null,
       "raw": "Earnings announcement* for RCL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "HOOD": {
       "date": null,
       "raw": "Earnings announcement* for HOOD:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ACGL": {
       "date": null,
       "raw": "Earnings announcement* for ACGL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "FE": {
       "date": null,
       "raw": "Earnings announcement* for FE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ST": {
       "date": null,
       "raw": "Earnings announcement* for ST:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "INTA": {
       "date": null,
       "raw": "Earnings announcement* for INTA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "RRC": {
       "date": null,
       "raw": "Earnings announcement* for RRC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PAMT": {
       "date": null,
       "raw": "Earnings announcement* for PAMT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "RVSB": {
       "date": null,
@@ -24805,7 +24818,7 @@
     "STLA": {
       "date": null,
       "raw": "Earnings announcement* for STLA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "JMKE": {
       "date": null,
@@ -24910,7 +24923,7 @@
     "BSX": {
       "date": null,
       "raw": "Earnings announcement* for BSX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ADP": {
       "date": null,
@@ -25005,7 +25018,7 @@
     "KLAC": {
       "date": null,
       "raw": "Earnings announcement* for KLAC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GRBK": {
       "date": null,
@@ -25025,12 +25038,12 @@
     "GOOG": {
       "date": null,
       "raw": "Earnings announcement* for GOOG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BHE": {
       "date": null,
       "raw": "Earnings announcement* for BHE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "EPAC": {
       "date": "2026-12-16",
@@ -25040,7 +25053,7 @@
     "BIIB": {
       "date": null,
       "raw": "Earnings announcement* for BIIB:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "HONA": {
       "date": null,
@@ -25050,7 +25063,7 @@
     "F": {
       "date": null,
       "raw": "Earnings announcement* for F:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TYL": {
       "date": null,
@@ -25065,7 +25078,7 @@
     "NEO": {
       "date": null,
       "raw": "Earnings announcement* for NEO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CHRW": {
       "date": null,
@@ -25075,52 +25088,52 @@
     "LH": {
       "date": null,
       "raw": "Earnings announcement* for LH:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MKL": {
       "date": null,
       "raw": "Earnings announcement* for MKL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SCI": {
       "date": null,
       "raw": "Earnings announcement* for SCI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SFM": {
       "date": null,
       "raw": "Earnings announcement* for SFM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AWK": {
       "date": null,
       "raw": "Earnings announcement* for AWK:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "IP": {
       "date": null,
       "raw": "Earnings announcement* for IP:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GEN": {
       "date": null,
       "raw": "Earnings announcement* for GEN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GRMN": {
       "date": null,
       "raw": "Earnings announcement* for GRMN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SAN": {
       "date": null,
       "raw": "Earnings announcement* for SAN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "UBS": {
       "date": null,
       "raw": "Earnings announcement* for UBS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "NMR": {
       "date": null,
@@ -25130,72 +25143,72 @@
     "DB": {
       "date": null,
       "raw": "Earnings announcement* for DB:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BBVA": {
       "date": null,
       "raw": "Earnings announcement* for BBVA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "VICI": {
       "date": null,
       "raw": "Earnings announcement* for VICI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TMUS": {
       "date": null,
       "raw": "Earnings announcement* for TMUS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MAA": {
       "date": null,
       "raw": "Earnings announcement* for MAA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "INVH": {
       "date": null,
       "raw": "Earnings announcement* for INVH:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "FTV": {
       "date": null,
       "raw": "Earnings announcement* for FTV:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "EG": {
       "date": null,
       "raw": "Earnings announcement* for EG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "EBAY": {
       "date": null,
       "raw": "Earnings announcement* for EBAY:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BOOT": {
       "date": null,
       "raw": "Earnings announcement* for BOOT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MORN": {
       "date": null,
       "raw": "Earnings announcement* for MORN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CMG": {
       "date": null,
       "raw": "Earnings announcement* for CMG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "JLL": {
       "date": null,
       "raw": "Earnings announcement* for JLL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GPI": {
       "date": null,
       "raw": "Earnings announcement* for GPI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "UMC": {
       "date": null,
@@ -25205,7 +25218,7 @@
     "PWP": {
       "date": null,
       "raw": "Earnings announcement* for PWP:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "DVA": {
       "date": null,
@@ -25420,7 +25433,7 @@
     "LHX": {
       "date": null,
       "raw": "Earnings announcement* for LHX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GTX": {
       "date": null,
@@ -25480,7 +25493,7 @@
     "TWLO": {
       "date": null,
       "raw": "Earnings announcement* for TWLO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "APG": {
       "date": null,
@@ -25500,137 +25513,137 @@
     "ALGM": {
       "date": null,
       "raw": "Earnings announcement* for ALGM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BBIO": {
       "date": null,
       "raw": "Earnings announcement* for BBIO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "FSS": {
       "date": null,
       "raw": "Earnings announcement* for FSS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "OLN": {
       "date": null,
       "raw": "Earnings announcement* for OLN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "HWM": {
       "date": null,
       "raw": "Earnings announcement* for HWM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "RSG": {
       "date": null,
       "raw": "Earnings announcement* for RSG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "FSLR": {
       "date": null,
       "raw": "Earnings announcement* for FSLR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PWR": {
       "date": null,
       "raw": "Earnings announcement* for PWR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GDDY": {
       "date": null,
       "raw": "Earnings announcement* for GDDY:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "EME": {
       "date": null,
       "raw": "Earnings announcement* for EME:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "LTH": {
       "date": null,
       "raw": "Earnings announcement* for LTH:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ALNY": {
       "date": null,
       "raw": "Earnings announcement* for ALNY:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CSW": {
       "date": null,
       "raw": "Earnings announcement* for CSW:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SPXC": {
       "date": null,
       "raw": "Earnings announcement* for SPXC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MTX": {
       "date": null,
       "raw": "Earnings announcement* for MTX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PINS": {
       "date": null,
       "raw": "Earnings announcement* for PINS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AOS": {
       "date": null,
       "raw": "Earnings announcement* for AOS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "WEC": {
       "date": null,
       "raw": "Earnings announcement* for WEC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BMY": {
       "date": null,
       "raw": "Earnings announcement* for BMY:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GILD": {
       "date": null,
       "raw": "Earnings announcement* for GILD:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "RMD": {
       "date": null,
       "raw": "Earnings announcement* for RMD:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MPWR": {
       "date": null,
       "raw": "Earnings announcement* for MPWR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GLPI": {
       "date": null,
       "raw": "Earnings announcement* for GLPI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "LYG": {
       "date": null,
       "raw": "Earnings announcement* for LYG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ING": {
       "date": null,
       "raw": "Earnings announcement* for ING:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BG": {
       "date": null,
       "raw": "Earnings announcement* for BG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TT": {
       "date": null,
       "raw": "Earnings announcement* for TT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TXT": {
       "date": null,
@@ -25640,82 +25653,82 @@
     "KIM": {
       "date": null,
       "raw": "Earnings announcement* for KIM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AJG": {
       "date": null,
       "raw": "Earnings announcement* for AJG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CTSH": {
       "date": null,
       "raw": "Earnings announcement* for CTSH:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AMP": {
       "date": null,
       "raw": "Earnings announcement* for AMP:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MO": {
       "date": null,
       "raw": "Earnings announcement* for MO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "FMC": {
       "date": null,
       "raw": "Earnings announcement* for FMC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "LGND": {
       "date": null,
       "raw": "Earnings announcement* for LGND:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "DXCM": {
       "date": null,
       "raw": "Earnings announcement* for DXCM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "HOG": {
       "date": null,
       "raw": "Earnings announcement* for HOG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MIAX": {
       "date": null,
       "raw": "Earnings announcement* for MIAX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "IDA": {
       "date": null,
       "raw": "Earnings announcement* for IDA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PATK": {
       "date": null,
       "raw": "Earnings announcement* for PATK:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SUPN": {
       "date": null,
       "raw": "Earnings announcement* for SUPN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ERIE": {
       "date": null,
       "raw": "Earnings announcement* for ERIE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "INGM": {
       "date": null,
       "raw": "Earnings announcement* for INGM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ILMN": {
       "date": null,
       "raw": "Earnings announcement* for ILMN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CLBK": {
       "date": null,
@@ -25785,12 +25798,12 @@
     "GTES": {
       "date": null,
       "raw": "Earnings announcement* for GTES:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "RBC": {
       "date": null,
       "raw": "Earnings announcement* for RBC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CL": {
       "date": null,
@@ -25800,22 +25813,22 @@
     "KVUE": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CCJ": {
       "date": null,
       "raw": "Earnings announcement* for CCJ:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AZN": {
       "date": null,
       "raw": "Earnings announcement* for AZN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SNY": {
       "date": null,
       "raw": "Earnings announcement* for SNY:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "REGN": {
       "date": null,
@@ -25825,7 +25838,7 @@
     "MGA": {
       "date": null,
       "raw": "Earnings announcement* for MGA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "XPO": {
       "date": null,
@@ -25845,17 +25858,17 @@
     "OGN": {
       "date": null,
       "raw": "Earnings announcement* for OGN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "NVT": {
       "date": null,
       "raw": "Earnings announcement* for NVT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BP": {
       "date": null,
       "raw": "Earnings announcement* for BP:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AAPL": {
       "date": null,
@@ -25895,7 +25908,7 @@
     "LITE": {
       "date": null,
       "raw": "Earnings announcement* for LITE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PLTR": {
       "date": null,
@@ -25965,7 +25978,7 @@
     "LSCC": {
       "date": null,
       "raw": "Earnings announcement* for LSCC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "VSNT": {
       "date": null,
@@ -25975,42 +25988,42 @@
     "RIG": {
       "date": null,
       "raw": "Earnings announcement* for RIG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "O": {
       "date": null,
       "raw": "Earnings announcement* for O:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "EL": {
       "date": null,
       "raw": "Earnings announcement* for EL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AEIS": {
       "date": null,
       "raw": "Earnings announcement* for AEIS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ON": {
       "date": null,
       "raw": "Earnings announcement* for ON:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "WMB": {
       "date": null,
       "raw": "Earnings announcement* for WMB:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BWXT": {
       "date": null,
       "raw": "Earnings announcement* for BWXT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "VRTX": {
       "date": null,
       "raw": "Earnings announcement* for VRTX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "FN": {
       "date": null,
@@ -26020,17 +26033,17 @@
     "PEG": {
       "date": null,
       "raw": "Earnings announcement* for PEG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "UDR": {
       "date": null,
       "raw": "Earnings announcement* for UDR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CHKP": {
       "date": null,
       "raw": "Earnings announcement* for CHKP:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "DOC": {
       "date": null,
@@ -26040,47 +26053,47 @@
     "ICHR": {
       "date": null,
       "raw": "Earnings announcement* for ICHR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "VOYG": {
       "date": null,
       "raw": "Earnings announcement* for VOYG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "FOX": {
       "date": null,
       "raw": "Earnings announcement* for FOX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AESI": {
       "date": null,
       "raw": "Earnings announcement* for AESI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "LGIH": {
       "date": null,
       "raw": "Earnings announcement* for LGIH:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "RHP": {
       "date": null,
       "raw": "Earnings announcement* for RHP:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GRAB": {
       "date": null,
       "raw": "Earnings announcement* for GRAB:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "FANG": {
       "date": null,
       "raw": "Earnings announcement* for FANG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CC": {
       "date": null,
       "raw": "Earnings announcement* for CC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "LPX": {
       "date": null,
@@ -26230,7 +26243,7 @@
     "PCVX": {
       "date": null,
       "raw": "Earnings announcement* for PCVX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "RYTM": {
       "date": null,
@@ -26285,22 +26298,22 @@
     "IBRX": {
       "date": null,
       "raw": "Earnings announcement* for IBRX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ALKS": {
       "date": null,
       "raw": "Earnings announcement* for ALKS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ATRC": {
       "date": null,
       "raw": "Earnings announcement* for ATRC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "RARE": {
       "date": null,
       "raw": "Earnings announcement* for RARE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "RVTY": {
       "date": null,
@@ -26310,42 +26323,42 @@
     "AMGN": {
       "date": null,
       "raw": "Earnings announcement* for AMGN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ETN": {
       "date": null,
       "raw": "Earnings announcement* for ETN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "HMN": {
       "date": null,
       "raw": "Earnings announcement* for HMN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "DD": {
       "date": null,
       "raw": "Earnings announcement* for DD:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "LTC": {
       "date": null,
       "raw": "Earnings announcement* for LTC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PRU": {
       "date": null,
       "raw": "Earnings announcement* for PRU:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SWKS": {
       "date": null,
       "raw": "Earnings announcement* for SWKS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "JKHY": {
       "date": null,
       "raw": "Earnings announcement* for JKHY:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TEVA": {
       "date": null,
@@ -26360,47 +26373,47 @@
     "BR": {
       "date": null,
       "raw": "Earnings announcement* for BR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MOS": {
       "date": null,
       "raw": "Earnings announcement* for MOS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "LDOS": {
       "date": null,
       "raw": "Earnings announcement* for LDOS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "EXPD": {
       "date": null,
       "raw": "Earnings announcement* for EXPD:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ANET": {
       "date": null,
       "raw": "Earnings announcement* for ANET:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AME": {
       "date": null,
       "raw": "Earnings announcement* for AME:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PRIM": {
       "date": null,
       "raw": "Earnings announcement* for PRIM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "FWRG": {
       "date": null,
       "raw": "Earnings announcement* for FWRG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "FTK": {
       "date": null,
       "raw": "Earnings announcement* for FTK:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MDLN": {
       "date": null,
@@ -26425,7 +26438,7 @@
     "GWRS": {
       "date": null,
       "raw": "Earnings announcement* for GWRS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "KHC": {
       "date": null,
@@ -26665,7 +26678,7 @@
     "COHR": {
       "date": null,
       "raw": "Earnings announcement* for COHR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "WOLF": {
       "date": null,
@@ -26675,7 +26688,7 @@
     "SN": {
       "date": null,
       "raw": "Earnings announcement* for SN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ACHC": {
       "date": null,
@@ -26690,47 +26703,47 @@
     "HCC": {
       "date": null,
       "raw": "Earnings announcement* for HCC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ESAB": {
       "date": null,
       "raw": "Earnings announcement* for ESAB:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "DDOG": {
       "date": null,
       "raw": "Earnings announcement* for DDOG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "EMR": {
       "date": null,
       "raw": "Earnings announcement* for EMR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CYTK": {
       "date": null,
       "raw": "Earnings announcement* for CYTK:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ITT": {
       "date": null,
       "raw": "Earnings announcement* for ITT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "FIS": {
       "date": null,
       "raw": "Earnings announcement* for FIS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PODD": {
       "date": null,
       "raw": "Earnings announcement* for PODD:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PTC": {
       "date": null,
       "raw": "Earnings announcement* for PTC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BEP": {
       "date": null,
@@ -26740,22 +26753,22 @@
     "STE": {
       "date": null,
       "raw": "Earnings announcement* for STE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CXT": {
       "date": null,
       "raw": "Earnings announcement* for CXT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AMCR": {
       "date": null,
       "raw": "Earnings announcement* for AMCR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TRMB": {
       "date": null,
       "raw": "Earnings announcement* for TRMB:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "VIAV": {
       "date": null,
@@ -26765,12 +26778,12 @@
     "USPH": {
       "date": null,
       "raw": "Earnings announcement* for USPH:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BCRX": {
       "date": null,
       "raw": "Earnings announcement* for BCRX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GWW": {
       "date": null,
@@ -26780,122 +26793,122 @@
     "ELF": {
       "date": null,
       "raw": "Earnings announcement* for ELF:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "NICE": {
       "date": null,
       "raw": "Earnings announcement* for NICE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GOLD": {
       "date": null,
       "raw": "Earnings announcement* for GOLD:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MSI": {
       "date": null,
       "raw": "Earnings announcement* for MSI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TM": {
       "date": null,
       "raw": "Earnings announcement* for TM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MET": {
       "date": null,
       "raw": "Earnings announcement* for MET:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "EXPE": {
       "date": null,
       "raw": "Earnings announcement* for EXPE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "EW": {
       "date": null,
       "raw": "Earnings announcement* for EW:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CF": {
       "date": null,
       "raw": "Earnings announcement* for CF:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "COR": {
       "date": null,
       "raw": "Earnings announcement* for COR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AFL": {
       "date": null,
       "raw": "Earnings announcement* for AFL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ATO": {
       "date": null,
       "raw": "Earnings announcement* for ATO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CDRE": {
       "date": null,
       "raw": "Earnings announcement* for CDRE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ALB": {
       "date": null,
       "raw": "Earnings announcement* for ALB:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ARQT": {
       "date": null,
       "raw": "Earnings announcement* for ARQT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "W": {
       "date": null,
       "raw": "Earnings announcement* for W:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "NWS": {
       "date": null,
       "raw": "Earnings announcement* for NWS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TECH": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AVNT": {
       "date": null,
       "raw": "Earnings announcement* for AVNT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "NWE": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "VCYT": {
       "date": null,
       "raw": "Earnings announcement* for VCYT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SMA": {
       "date": null,
       "raw": "Earnings announcement* for SMA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TPC": {
       "date": null,
       "raw": "Earnings announcement* for TPC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BORR": {
       "date": null,
       "raw": "Earnings announcement* for BORR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "UTHR": {
       "date": null,
@@ -26905,7 +26918,7 @@
     "MAIR": {
       "date": null,
       "raw": "Earnings announcement* for MAIR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ABNB": {
       "date": null,
@@ -27065,7 +27078,7 @@
     "NET": {
       "date": null,
       "raw": "Earnings announcement* for NET:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PRM": {
       "date": null,
@@ -27085,7 +27098,7 @@
     "SOLV": {
       "date": null,
       "raw": "Earnings announcement* for SOLV:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CNR": {
       "date": null,
@@ -27120,7 +27133,7 @@
     "PTON": {
       "date": null,
       "raw": "Earnings announcement* for PTON:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TAP": {
       "date": null,
@@ -27130,92 +27143,92 @@
     "GH": {
       "date": null,
       "raw": "Earnings announcement* for GH:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "DVN": {
       "date": null,
       "raw": "Earnings announcement* for DVN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "HALO": {
       "date": null,
       "raw": "Earnings announcement* for HALO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MTSI": {
       "date": null,
       "raw": "Earnings announcement* for MTSI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TNDM": {
       "date": null,
       "raw": "Earnings announcement* for TNDM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MCHP": {
       "date": null,
       "raw": "Earnings announcement* for MCHP:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GMED": {
       "date": null,
       "raw": "Earnings announcement* for GMED:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PBA": {
       "date": null,
       "raw": "Earnings announcement* for PBA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "IBP": {
       "date": null,
       "raw": "Earnings announcement* for IBP:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "WPM": {
       "date": null,
       "raw": "Earnings announcement* for WPM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AGIO": {
       "date": null,
       "raw": "Earnings announcement* for AGIO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AORT": {
       "date": null,
       "raw": "Earnings announcement* for AORT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SHAK": {
       "date": null,
       "raw": "Earnings announcement* for SHAK:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TXRH": {
       "date": null,
       "raw": "Earnings announcement* for TXRH:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "DCO": {
       "date": null,
       "raw": "Earnings announcement* for DCO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MIDD": {
       "date": null,
       "raw": "Earnings announcement* for MIDD:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "COMP": {
       "date": null,
       "raw": "Earnings announcement* for COMP:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SKWD": {
       "date": null,
       "raw": "Earnings announcement* for SKWD:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "KMB": {
       "date": "2027-01-26",
@@ -27225,47 +27238,47 @@
     "MNST": {
       "date": null,
       "raw": "Earnings announcement* for MNST:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AEE": {
       "date": null,
       "raw": "Earnings announcement* for AEE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SRE": {
       "date": null,
       "raw": "Earnings announcement* for SRE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "DUK": {
       "date": null,
       "raw": "Earnings announcement* for DUK:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "WMS": {
       "date": null,
       "raw": "Earnings announcement* for WMS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GMAB": {
       "date": null,
       "raw": "Earnings announcement* for GMAB:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MT": {
       "date": null,
       "raw": "Earnings announcement* for MT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "WYNN": {
       "date": null,
       "raw": "Earnings announcement* for WYNN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TPR": {
       "date": null,
       "raw": "Earnings announcement* for TPR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SPG": {
       "date": null,
@@ -27275,127 +27288,127 @@
     "REG": {
       "date": null,
       "raw": "Earnings announcement* for REG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CAH": {
       "date": null,
       "raw": "Earnings announcement* for CAH:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AXON": {
       "date": null,
       "raw": "Earnings announcement* for AXON:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AKAM": {
       "date": null,
       "raw": "Earnings announcement* for AKAM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GIL": {
       "date": null,
       "raw": "Earnings announcement* for GIL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SPHR": {
       "date": null,
       "raw": "Earnings announcement* for SPHR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "FLL": {
       "date": null,
       "raw": "Earnings announcement* for FLL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "QNT": {
       "date": null,
       "raw": "Earnings announcement* for QNT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SARO": {
       "date": null,
       "raw": "Earnings announcement* for SARO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "FIP": {
       "date": null,
       "raw": "Earnings announcement* for FIP:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "IAG": {
       "date": null,
       "raw": "Earnings announcement* for IAG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "DTE": {
       "date": null,
       "raw": "Earnings announcement* for DTE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "EPAM": {
       "date": null,
       "raw": "Earnings announcement* for EPAM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CMI": {
       "date": null,
       "raw": "Earnings announcement* for CMI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SNDA": {
       "date": null,
       "raw": "Earnings announcement* for SNDA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "DMLP": {
       "date": null,
       "raw": "Earnings announcement* for DMLP:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "KRP": {
       "date": null,
       "raw": "Earnings announcement* for KRP:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "IONQ": {
       "date": null,
       "raw": "Earnings announcement* for IONQ:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "FA": {
       "date": null,
       "raw": "Earnings announcement* for FA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SVV": {
       "date": null,
       "raw": "Earnings announcement* for SVV:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "LFST": {
       "date": null,
       "raw": "Earnings announcement* for LFST:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AUGO": {
       "date": null,
       "raw": "Earnings announcement* for AUGO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "KBDC": {
       "date": null,
       "raw": "Earnings announcement* for KBDC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "NGL": {
       "date": null,
       "raw": "Earnings announcement* for NGL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ONC": {
       "date": null,
       "raw": "Earnings announcement* for ONC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "YORW": {
       "date": null,
@@ -27415,7 +27428,7 @@
     "UA": {
       "date": null,
       "raw": "Earnings announcement* for UA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CHTR": {
       "date": null,
@@ -27475,22 +27488,22 @@
     "AMR": {
       "date": null,
       "raw": "Earnings announcement* for AMR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MRNA": {
       "date": null,
       "raw": "Earnings announcement* for MRNA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "UI": {
       "date": null,
       "raw": "Earnings announcement* for UI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "HMC": {
       "date": null,
       "raw": "Earnings announcement* for HMC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BEN": {
       "date": null,
@@ -27500,7 +27513,7 @@
     "ENB": {
       "date": null,
       "raw": "Earnings announcement* for ENB:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ELAN": {
       "date": null,
@@ -27515,12 +27528,12 @@
     "TLK": {
       "date": null,
       "raw": "Earnings announcement* for TLK:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "STLN": {
       "date": null,
       "raw": "Earnings announcement* for STLN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "OXY": {
       "date": null,
@@ -27550,7 +27563,7 @@
     "QLYS": {
       "date": null,
       "raw": "Earnings announcement* for QLYS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "NRG": {
       "date": null,
@@ -27615,57 +27628,57 @@
     "KSPI": {
       "date": null,
       "raw": "Earnings announcement* for KSPI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PRAX": {
       "date": null,
       "raw": "Earnings announcement* for PRAX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TTD": {
       "date": null,
       "raw": "Earnings announcement* for TTD:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CEG": {
       "date": null,
       "raw": "Earnings announcement* for CEG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "NHI": {
       "date": null,
       "raw": "Earnings announcement* for NHI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "IX": {
       "date": null,
       "raw": "Earnings announcement* for IX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MNDY": {
       "date": null,
       "raw": "Earnings announcement* for MNDY:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "NOVT": {
       "date": null,
       "raw": "Earnings announcement* for NOVT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "RKLB": {
       "date": null,
       "raw": "Earnings announcement* for RKLB:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ORKA": {
       "date": null,
       "raw": "Earnings announcement* for ORKA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ATTO": {
       "date": null,
       "raw": "Earnings announcement* for ATTO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ONON": {
       "date": null,
@@ -27680,7 +27693,7 @@
     "ETOR": {
       "date": null,
       "raw": "Earnings announcement* for ETOR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BTDR": {
       "date": null,
@@ -27710,7 +27723,7 @@
     "BRSL": {
       "date": null,
       "raw": "Earnings announcement* for BRSL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ALC": {
       "date": null,
@@ -27720,32 +27733,32 @@
     "HUMA": {
       "date": null,
       "raw": "Earnings announcement* for HUMA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "VG": {
       "date": null,
       "raw": "Earnings announcement* for VG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AZTA": {
       "date": null,
       "raw": "Earnings announcement* for AZTA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ALH": {
       "date": null,
       "raw": "Earnings announcement* for ALH:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MANE": {
       "date": null,
       "raw": "Earnings announcement* for MANE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "WIX": {
       "date": null,
       "raw": "Earnings announcement* for WIX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "COYA": {
       "date": null,
@@ -27760,22 +27773,22 @@
     "ICL": {
       "date": null,
       "raw": "Earnings announcement* for ICL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BRVE": {
       "date": null,
       "raw": "Earnings announcement* for BRVE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "IMTX": {
       "date": null,
       "raw": "Earnings announcement* for IMTX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ACON": {
       "date": null,
       "raw": "Earnings announcement* for ACON:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CTVA": {
       "date": null,
@@ -27815,52 +27828,52 @@
     "MICR": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "LNT": {
       "date": null,
       "raw": "Earnings announcement* for LNT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "EIX": {
       "date": null,
       "raw": "Earnings announcement* for EIX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "LNTH": {
       "date": null,
       "raw": "Earnings announcement* for LNTH:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "STRC": {
       "date": null,
       "raw": "Earnings announcement* for STRC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ENGQF": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MRAAF": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "TKO": {
       "date": null,
       "raw": "Earnings announcement* for TKO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "LGN": {
       "date": null,
       "raw": "Earnings announcement* for LGN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CDNL": {
       "date": null,
       "raw": "Earnings announcement* for CDNL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AMAT": {
       "date": null,
@@ -27925,32 +27938,32 @@
     "YETI": {
       "date": null,
       "raw": "Earnings announcement* for YETI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "VUZI": {
       "date": null,
       "raw": "Earnings announcement* for VUZI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "KOD": {
       "date": null,
       "raw": "Earnings announcement* for KOD:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "AVAH": {
       "date": null,
       "raw": "Earnings announcement* for AVAH:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ALMS": {
       "date": null,
       "raw": "Earnings announcement* for ALMS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SCTX": {
       "date": null,
       "raw": "Earnings announcement* for SCTX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SMFG": {
       "date": null,
@@ -27975,12 +27988,12 @@
     "IMXI": {
       "date": null,
       "raw": "Earnings announcement* for IMXI:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "JBGS": {
       "date": null,
       "raw": "Earnings announcement* for JBGS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SHAZ": {
       "date": null,
@@ -28005,12 +28018,12 @@
     "ACM": {
       "date": null,
       "raw": "Earnings announcement* for ACM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BEKE": {
       "date": null,
       "raw": "Earnings announcement* for BEKE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "NVDA": {
       "date": null,
@@ -28030,7 +28043,7 @@
     "KLAR": {
       "date": null,
       "raw": "Earnings announcement* for KLAR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "DIS": {
       "date": null,
@@ -28050,17 +28063,17 @@
     "VIK": {
       "date": null,
       "raw": "Earnings announcement* for VIK:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ESLT": {
       "date": null,
       "raw": "Earnings announcement* for ESLT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "LZB": {
       "date": null,
       "raw": "Earnings announcement* for LZB:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PONY": {
       "date": null,
@@ -28090,12 +28103,12 @@
     "TGT": {
       "date": null,
       "raw": "Earnings announcement* for TGT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SBLK": {
       "date": null,
       "raw": "Earnings announcement* for SBLK:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "WMG": {
       "date": null,
@@ -28150,27 +28163,27 @@
     "INTU": {
       "date": null,
       "raw": "Earnings announcement* for INTU:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ESE": {
       "date": null,
       "raw": "Earnings announcement* for ESE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GAP": {
       "date": null,
       "raw": "Earnings announcement* for GAP:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "NTES": {
       "date": null,
       "raw": "Earnings announcement* for NTES:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BNR": {
       "date": null,
       "raw": "Earnings announcement* for BNR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GIS": {
       "date": "2026-12-17",
@@ -28180,37 +28193,37 @@
     "BJ": {
       "date": null,
       "raw": "Earnings announcement* for BJ:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SMTC": {
       "date": null,
       "raw": "Earnings announcement* for SMTC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "A": {
       "date": null,
       "raw": "Earnings announcement* for A:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "HPE": {
       "date": null,
       "raw": "Earnings announcement* for HPE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "J": {
       "date": null,
       "raw": "Earnings announcement* for J:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CENTA": {
       "date": null,
       "raw": "Earnings announcement* for CENTA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CRWD": {
       "date": null,
       "raw": "Earnings announcement* for CRWD:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SO": {
       "date": null,
@@ -28220,17 +28233,17 @@
     "GNRC": {
       "date": null,
       "raw": "Earnings announcement* for GNRC:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "R": {
       "date": null,
       "raw": "Earnings announcement* for R:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GSK": {
       "date": null,
       "raw": "Earnings announcement* for GSK:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "WDAY": {
       "date": null,
@@ -28250,12 +28263,12 @@
     "MDT": {
       "date": null,
       "raw": "Earnings announcement* for MDT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ADSK": {
       "date": null,
       "raw": "Earnings announcement* for ADSK:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "DLTR": {
       "date": null,
@@ -28265,27 +28278,27 @@
     "SJM": {
       "date": null,
       "raw": "Earnings announcement* for SJM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "HPQ": {
       "date": null,
       "raw": "Earnings announcement* for HPQ:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "DELL": {
       "date": null,
       "raw": "Earnings announcement* for DELL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "BBY": {
       "date": null,
       "raw": "Earnings announcement* for BBY:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "DKS": {
       "date": null,
       "raw": "Earnings announcement* for DKS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "DE": {
       "date": null,
@@ -28300,7 +28313,7 @@
     "ACLLY": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "CRDO": {
       "date": null,
@@ -28410,27 +28423,27 @@
     "RTO": {
       "date": null,
       "raw": "Earnings announcement* for RTO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MRVL": {
       "date": null,
       "raw": "Earnings announcement* for MRVL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "HQY": {
       "date": null,
       "raw": "Earnings announcement* for HQY:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "MDB": {
       "date": null,
       "raw": "Earnings announcement* for MDB:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "GTLB": {
       "date": null,
       "raw": "Earnings announcement* for GTLB:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "M": {
       "date": null,
@@ -28460,27 +28473,27 @@
     "AMH": {
       "date": null,
       "raw": "Earnings announcement* for AMH:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "ARMK": {
       "date": null,
       "raw": "Earnings announcement* for ARMK:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "PHR": {
       "date": null,
       "raw": "Earnings announcement* for PHR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "SIG": {
       "date": null,
       "raw": "Earnings announcement* for SIG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "DSGX": {
       "date": null,
       "raw": "Earnings announcement* for DSGX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
     },
     "KR": {
       "date": null,
@@ -28520,7 +28533,12 @@
     "ULTA": {
       "date": null,
       "raw": "Earnings announcement* for ULTA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T02:37:41.970Z"
+      "checked": "2026-12-08T23:48:36.939Z"
+    },
+    "TBLA": {
+      "date": null,
+      "raw": "Earnings announcement* for TBLA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
+      "checked": "2026-12-08T23:48:36.939Z"
     }
   }
 }
