@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:48:36.939Z",
+  "updatedAt": "2026-12-09T05:58:40.607Z",
   "econ": [
     {
       "id": "1001661392401",
@@ -4623,357 +4623,6 @@
     }
   ],
   "earnings": [
-    {
-      "date": "2026-10-20",
-      "ticker": "SPCX",
-      "name": "Space Exploration Technologies Corp.",
-      "time": "",
-      "marketCap": 1741092420000,
-      "quarter": "Sep/2026",
-      "epsForecast": 0.1,
-      "estimates": 9,
-      "lastYearEps": null,
-      "eps": 0.35,
-      "surprise": 250
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "GE",
-      "name": "GE Aerospace",
-      "time": "",
-      "marketCap": 343703192000,
-      "quarter": "Sep/2026",
-      "epsForecast": 2.02,
-      "estimates": 7,
-      "lastYearEps": null,
-      "eps": 2.25,
-      "surprise": 11.39
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "RTX",
-      "name": "RTX Corporation",
-      "time": "",
-      "marketCap": 274152342000,
-      "quarter": "Sep/2026",
-      "epsForecast": 1.78,
-      "estimates": 5,
-      "lastYearEps": null,
-      "eps": 2.26,
-      "surprise": 26.97
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "NFLX",
-      "name": "Netflix, Inc.",
-      "time": "",
-      "marketCap": 242191106000,
-      "quarter": "Sep/2026",
-      "epsForecast": 0.82,
-      "estimates": 13,
-      "lastYearEps": null,
-      "eps": 0.87,
-      "surprise": 6.1
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "ISRG",
-      "name": "Intuitive Surgical, Inc.",
-      "time": "",
-      "marketCap": 145358111000,
-      "quarter": "Sep/2026",
-      "epsForecast": 2.13,
-      "estimates": 8,
-      "lastYearEps": null,
-      "eps": 2.53,
-      "surprise": 18.78
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "CB",
-      "name": "Chubb Limited",
-      "time": "",
-      "marketCap": 144601694000,
-      "quarter": "Sep/2026",
-      "epsForecast": 6.53,
-      "estimates": 10,
-      "lastYearEps": null,
-      "eps": 7.66,
-      "surprise": 17.3
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "COF",
-      "name": "Capital One Financial Corporation",
-      "time": "",
-      "marketCap": 106916504000,
-      "quarter": "Sep/2026",
-      "epsForecast": 5.45,
-      "estimates": 8,
-      "lastYearEps": null,
-      "eps": 6.69,
-      "surprise": 22.75
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "MMM",
-      "name": "3M Company",
-      "time": "",
-      "marketCap": 98736685000,
-      "quarter": "Sep/2026",
-      "epsForecast": 2.4,
-      "estimates": 5,
-      "lastYearEps": null,
-      "eps": 2.5,
-      "surprise": 4.17
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "NOC",
-      "name": "Northrop Grumman Corporation",
-      "time": "",
-      "marketCap": 81699865000,
-      "quarter": "Sep/2026",
-      "epsForecast": 7.22,
-      "estimates": 6,
-      "lastYearEps": null,
-      "eps": 7.89,
-      "surprise": 9.28
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "AMX",
-      "name": "America Movil, S.A.B. de C.V.",
-      "time": "",
-      "marketCap": 73979658000,
-      "quarter": "Sep/2026",
-      "epsForecast": 0.46,
-      "estimates": 3,
-      "lastYearEps": null,
-      "eps": 0.47,
-      "surprise": 2.17
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "GM",
-      "name": "General Motors Company",
-      "time": "",
-      "marketCap": 71153394000,
-      "quarter": "Sep/2026",
-      "epsForecast": 3.55,
-      "estimates": 6,
-      "lastYearEps": null,
-      "eps": 3.7,
-      "surprise": 4.23
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "MSCI",
-      "name": "MSCI Inc.",
-      "time": "",
-      "marketCap": 47161401000,
-      "quarter": "Sep/2026",
-      "epsForecast": 4.98,
-      "estimates": 6,
-      "lastYearEps": null,
-      "eps": 5.11,
-      "surprise": 2.61
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "UAL",
-      "name": "United Airlines Holdings, Inc.",
-      "time": "",
-      "marketCap": 33139226600,
-      "quarter": "Sep/2026",
-      "epsForecast": 2.6,
-      "estimates": 7,
-      "lastYearEps": null,
-      "eps": 2.54,
-      "surprise": -2.31
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "HAL",
-      "name": "Halliburton Company",
-      "time": "",
-      "marketCap": 25880782800,
-      "quarter": "Sep/2026",
-      "epsForecast": 0.58,
-      "estimates": 9,
-      "lastYearEps": null,
-      "eps": 0.6,
-      "surprise": 3.45
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "EFX",
-      "name": "Equifax, Inc.",
-      "time": "",
-      "marketCap": 21283084300,
-      "quarter": "Sep/2026",
-      "epsForecast": 2.19,
-      "estimates": 9,
-      "lastYearEps": null,
-      "eps": 2.26,
-      "surprise": 3.2
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "SYF",
-      "name": "Synchrony Financial",
-      "time": "",
-      "marketCap": 20699080700,
-      "quarter": "Sep/2026",
-      "epsForecast": 2.48,
-      "estimates": 6,
-      "lastYearEps": null,
-      "eps": 2.68,
-      "surprise": 8.06
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "KEY",
-      "name": "KeyCorp",
-      "time": "",
-      "marketCap": 20116414500,
-      "quarter": "Sep/2026",
-      "epsForecast": 0.46,
-      "estimates": 7,
-      "lastYearEps": null,
-      "eps": 0.51,
-      "surprise": 10.87
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "GPC",
-      "name": "Genuine Parts Company",
-      "time": "",
-      "marketCap": 17186211800,
-      "quarter": "Sep/2026",
-      "epsForecast": 2.09,
-      "estimates": 5,
-      "lastYearEps": null,
-      "eps": 2.07,
-      "surprise": -0.96
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "EWBC",
-      "name": "East West Bancorp, Inc.",
-      "time": "",
-      "marketCap": 16107366400,
-      "quarter": "Sep/2026",
-      "epsForecast": 2.69,
-      "estimates": 9,
-      "lastYearEps": null,
-      "eps": 2.76,
-      "surprise": 2.6
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "HAS",
-      "name": "Hasbro, Inc.",
-      "time": "",
-      "marketCap": 15949929500,
-      "quarter": "Sep/2026",
-      "epsForecast": 1.86,
-      "estimates": 5,
-      "lastYearEps": null,
-      "eps": 2.9,
-      "surprise": 55.91
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "NLY",
-      "name": "Annaly Capital Management Inc.",
-      "time": "",
-      "marketCap": 13582757900,
-      "quarter": "Sep/2026",
-      "epsForecast": 0.77,
-      "estimates": 4,
-      "lastYearEps": null,
-      "eps": 0.8,
-      "surprise": 3.9
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "ELS",
-      "name": "Equity Lifestyle Properties, Inc.",
-      "time": "",
-      "marketCap": 12345511900,
-      "quarter": "Sep/2026",
-      "epsForecast": 0.79,
-      "estimates": 3,
-      "lastYearEps": null,
-      "eps": 0.79,
-      "surprise": null
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "MLI",
-      "name": "Mueller Industries, Inc.",
-      "time": "",
-      "marketCap": 11382622200,
-      "quarter": "Sep/2026",
-      "epsForecast": null,
-      "estimates": null,
-      "lastYearEps": null,
-      "eps": 1,
-      "surprise": null
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "ALLY",
-      "name": "Ally Financial Inc.",
-      "time": "",
-      "marketCap": 11010649100,
-      "quarter": "Sep/2026",
-      "epsForecast": 1.32,
-      "estimates": 6,
-      "lastYearEps": null,
-      "eps": 1.34,
-      "surprise": 1.52
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "ADC",
-      "name": "Agree Realty Corporation",
-      "time": "",
-      "marketCap": 9411508200,
-      "quarter": "Sep/2026",
-      "epsForecast": 1.11,
-      "estimates": 4,
-      "lastYearEps": null,
-      "eps": 1.15,
-      "surprise": 3.6
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "CBSH",
-      "name": "Commerce Bancshares, Inc.",
-      "time": "",
-      "marketCap": 7219177500,
-      "quarter": "Sep/2026",
-      "epsForecast": 1.07,
-      "estimates": 8,
-      "lastYearEps": null,
-      "eps": 1.08,
-      "surprise": 0.93
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "ALK",
-      "name": "Alaska Air Group, Inc.",
-      "time": "",
-      "marketCap": 3920107780,
-      "quarter": "Sep/2026",
-      "epsForecast": 0.35,
-      "estimates": 8,
-      "lastYearEps": null,
-      "eps": 0.36,
-      "surprise": 2.86
-    },
     {
       "date": "2026-10-21",
       "ticker": "META",
@@ -20049,7 +19698,7 @@
       "marketCap": 58451176,
       "quarter": "Sep/2026",
       "epsForecast": null,
-      "estimates": 2,
+      "estimates": null,
       "lastYearEps": -0.8,
       "eps": null,
       "surprise": null
@@ -21908,7 +21557,7 @@
       "marketCap": 51796660000,
       "quarter": "Dec/2026",
       "epsForecast": 2.13,
-      "estimates": 4,
+      "estimates": 5,
       "lastYearEps": null,
       "eps": null,
       "surprise": null
@@ -22025,7 +21674,7 @@
       "marketCap": 22182176800,
       "quarter": "Dec/2026",
       "epsForecast": 0.22,
-      "estimates": 4,
+      "estimates": 5,
       "lastYearEps": null,
       "eps": null,
       "surprise": null
@@ -24383,7 +24032,7 @@
     "CBKM": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T07:11:29.023Z"
+      "checked": "2026-12-09T05:58:40.607Z"
     },
     "MPB": {
       "date": null,
@@ -24393,27 +24042,27 @@
     "EWSB": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T07:11:29.023Z"
+      "checked": "2026-12-09T05:58:40.607Z"
     },
     "HEPA": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-08T07:11:29.023Z"
+      "checked": "2026-12-09T05:58:40.607Z"
     },
     "ADRX": {
       "date": null,
       "raw": "Earnings announcement* for ADRX:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T07:11:29.023Z"
+      "checked": "2026-12-09T05:58:40.607Z"
     },
     "QVCG": {
       "date": null,
       "raw": "Earnings announcement* for QVCG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T07:11:29.023Z"
+      "checked": "2026-12-09T05:58:40.607Z"
     },
     "ETRA": {
       "date": null,
       "raw": "Earnings announcement* for ETRA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T07:11:29.023Z"
+      "checked": "2026-12-09T05:58:40.607Z"
     },
     "MKTX": {
       "date": null,
@@ -25738,12 +25387,12 @@
     "BWFG": {
       "date": null,
       "raw": "Earnings announcement* for BWFG:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T07:11:29.023Z"
+      "checked": "2026-12-09T05:58:40.607Z"
     },
     "PBF": {
       "date": null,
       "raw": "Earnings announcement* for PBF:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T07:11:29.023Z"
+      "checked": "2026-12-09T05:58:40.607Z"
     },
     "CVX": {
       "date": null,
@@ -26913,7 +26562,7 @@
     "UTHR": {
       "date": null,
       "raw": "Earnings announcement* for UTHR:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T07:11:29.023Z"
+      "checked": "2026-12-09T05:58:40.607Z"
     },
     "MAIR": {
       "date": null,
@@ -27413,17 +27062,17 @@
     "YORW": {
       "date": null,
       "raw": "Earnings announcement* for YORW:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T07:11:29.023Z"
+      "checked": "2026-12-09T05:58:40.607Z"
     },
     "BGDE": {
       "date": null,
       "raw": "Earnings announcement* for BGDE:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T07:11:29.023Z"
+      "checked": "2026-12-09T05:58:40.607Z"
     },
     "GSAT": {
       "date": null,
       "raw": "Earnings announcement* for GSAT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T07:11:29.023Z"
+      "checked": "2026-12-09T05:58:40.607Z"
     },
     "UA": {
       "date": null,
@@ -27518,12 +27167,12 @@
     "ELAN": {
       "date": null,
       "raw": "Earnings announcement* for ELAN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T07:11:29.023Z"
+      "checked": "2026-12-09T05:58:40.607Z"
     },
     "DKL": {
       "date": null,
       "raw": "Earnings announcement* for DKL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-08T07:11:29.023Z"
+      "checked": "2026-12-09T05:58:40.607Z"
     },
     "TLK": {
       "date": null,
@@ -28539,6 +28188,51 @@
       "date": null,
       "raw": "Earnings announcement* for TBLA:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
       "checked": "2026-12-08T23:48:36.939Z"
+    },
+    "THO": {
+      "date": null,
+      "raw": "Earnings announcement* for THO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
+      "checked": "2026-12-09T05:58:40.607Z"
+    },
+    "SNPS": {
+      "date": null,
+      "raw": "Earnings announcement* for SNPS:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
+      "checked": "2026-12-09T05:58:40.607Z"
+    },
+    "CASY": {
+      "date": null,
+      "raw": "Earnings announcement* for CASY:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
+      "checked": "2026-12-09T05:58:40.607Z"
+    },
+    "LULU": {
+      "date": null,
+      "raw": "Earnings announcement* for LULU:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
+      "checked": "2026-12-09T05:58:40.607Z"
+    },
+    "AZO": {
+      "date": null,
+      "raw": "Earnings announcement* for AZO:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
+      "checked": "2026-12-09T05:58:40.607Z"
+    },
+    "CNM": {
+      "date": null,
+      "raw": "Earnings announcement* for CNM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
+      "checked": "2026-12-09T05:58:40.607Z"
+    },
+    "SAIL": {
+      "date": null,
+      "raw": "Earnings announcement* for SAIL:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
+      "checked": "2026-12-09T05:58:40.607Z"
+    },
+    "AVAV": {
+      "date": null,
+      "raw": "Earnings announcement* for AVAV:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
+      "checked": "2026-12-09T05:58:40.607Z"
+    },
+    "GME": {
+      "date": null,
+      "raw": "Earnings announcement* for GME:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
+      "checked": "2026-12-09T05:58:40.607Z"
     }
   }
 }
