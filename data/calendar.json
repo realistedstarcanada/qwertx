@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:12:54.392Z",
+  "updatedAt": "2026-12-11T10:59:33.094Z",
   "econ": [
     {
       "id": "1001661313601",
@@ -18136,35 +18136,35 @@
       "quarter": "Nov/2026",
       "epsForecast": 4.92,
       "estimates": 11,
-      "lastYearEps": 4.34,
-      "eps": null,
+      "lastYearEps": null,
+      "eps": 4.34,
       "surprise": null
     },
     {
       "date": "2026-12-10",
       "ticker": "CIEN",
       "name": "Ciena Corporation",
-      "time": "bmo",
+      "time": "",
       "marketCap": 37472903000,
       "quarter": "Oct/2026",
-      "epsForecast": 1.76,
+      "epsForecast": 1.77,
       "estimates": 8,
-      "lastYearEps": 0.64,
-      "eps": null,
-      "surprise": null
+      "lastYearEps": null,
+      "eps": 1.6,
+      "surprise": -9.6
     },
     {
       "date": "2026-12-10",
       "ticker": "BIRK",
       "name": "Birkenstock Holding plc",
-      "time": "bmo",
+      "time": "",
       "marketCap": 5366601700,
       "quarter": "Sep/2026",
       "epsForecast": 0.51,
       "estimates": 9,
-      "lastYearEps": 0.6,
-      "eps": null,
-      "surprise": null
+      "lastYearEps": null,
+      "eps": 0.6,
+      "surprise": 17.65
     },
     {
       "date": "2026-12-10",
@@ -18175,8 +18175,21 @@
       "quarter": "Oct/2026",
       "epsForecast": 0.67,
       "estimates": 8,
-      "lastYearEps": 1.71,
-      "eps": null,
+      "lastYearEps": null,
+      "eps": 1.71,
+      "surprise": null
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "COE",
+      "name": "51Talk Online Education Group",
+      "time": "",
+      "marketCap": 68423320,
+      "quarter": "Sep/2026",
+      "epsForecast": null,
+      "estimates": null,
+      "lastYearEps": null,
+      "eps": -0.06,
       "surprise": null
     },
     {
