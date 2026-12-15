@@ -15,7 +15,7 @@
   "rows": 517,
   "from": "2026-08-03",
   "to": "2026-08-31",
-  "mapped": 435,
+  "mapped": 433,
   "stocks": 445,
   "untyped": 0,
   "transactions": [
@@ -2100,8 +2100,7 @@
       "lo": 15001,
       "hi": 50000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "AES"
+      "cls": "stock"
     },
     {
       "no": 166,
@@ -3290,8 +3289,7 @@
       "lo": 1001,
       "hi": 15000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "AES"
+      "cls": "stock"
     },
     {
       "no": 258,

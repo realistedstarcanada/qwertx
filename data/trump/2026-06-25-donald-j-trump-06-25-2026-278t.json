@@ -15,7 +15,7 @@
   "rows": 1372,
   "from": "2026-04-01",
   "to": "2026-04-30",
-  "mapped": 1225,
+  "mapped": 1223,
   "stocks": 1323,
   "untyped": 0,
   "transactions": [
@@ -1318,8 +1318,7 @@
       "lo": 1001,
       "hi": 15000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "AES"
+      "cls": "stock"
     },
     {
       "no": 103,
@@ -3354,7 +3353,8 @@
       "hi": 50000,
       "checked": 2,
       "cls": "stock",
-      "tk": "TECH"
+      "tk": "XBIT",
+      "fz": 0.8
     },
     {
       "no": 260,
@@ -6389,8 +6389,7 @@
       "late": true,
       "lo": 15001,
       "hi": 50000,
-      "cls": "stock",
-      "tk": "DV"
+      "cls": "stock"
     },
     {
       "no": 496,

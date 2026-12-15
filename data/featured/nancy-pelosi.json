@@ -55,9 +55,14 @@
       "id": "20035780",
       "codes": 1,
       "parsed": 1
+    },
+    {
+      "id": "20037991",
+      "codes": 1,
+      "parsed": 1
     }
   ],
-  "updatedAt": "2026-12-14T03:46:11.977Z",
+  "updatedAt": "2026-12-15T10:03:50.934Z",
   "annualDoc": "10075701",
   "docs": {
     "10075701": {
@@ -1870,6 +1875,28 @@
           "hi": 100000,
           "label": "$50,001 – $100,000",
           "desc": "Cash proceeds from Warner Bros Discovery merger with Paramount Skydance.",
+          "option": null
+        }
+      ]
+    },
+    "20037991": {
+      "kind": "ptr",
+      "filed": "2026-12-11",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf",
+      "codes": 1,
+      "transactions": [
+        {
+          "name": "1635 Chestnut Street",
+          "ticker": null,
+          "code": "OT",
+          "owner": "SP",
+          "type": "buy",
+          "partial": false,
+          "date": "2026-11-16",
+          "lo": 1000001,
+          "hi": 5000000,
+          "label": "$1,000,001 – $5,000,000",
+          "desc": "Purchase of residential investment condominium.",
           "option": null
         }
       ]
