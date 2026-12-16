@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:11:30.611Z",
+  "updatedAt": "2026-12-16T21:25:20.358Z",
   "econ": [
     {
       "id": "1001659605901",
@@ -5952,6 +5952,19 @@
       "lastYearEps": null,
       "eps": 0.53,
       "surprise": 1.92
+    },
+    {
+      "date": "2026-10-28",
+      "ticker": "ALKT",
+      "name": "Alkami Technology, Inc.",
+      "time": "",
+      "marketCap": 1275944450,
+      "quarter": "Sep/2026",
+      "epsForecast": 0.04,
+      "estimates": 2,
+      "lastYearEps": null,
+      "eps": 0.04,
+      "surprise": null
     },
     {
       "date": "2026-10-28",
@@ -14197,6 +14210,19 @@
     },
     {
       "date": "2026-11-09",
+      "ticker": "PBT",
+      "name": "PBT Land and Minerals, Inc.",
+      "time": "",
+      "marketCap": 1232802690,
+      "quarter": "Sep/2026",
+      "epsForecast": null,
+      "estimates": null,
+      "lastYearEps": null,
+      "eps": 0.08,
+      "surprise": null
+    },
+    {
+      "date": "2026-11-09",
       "ticker": "ATTO",
       "name": "Attovia Therapeutics, Inc.",
       "time": "",
@@ -20757,6 +20783,19 @@
       "epsForecast": 0.22,
       "estimates": 4,
       "lastYearEps": 0.29,
+      "eps": null,
+      "surprise": null
+    },
+    {
+      "date": "2027-02-02",
+      "ticker": "ENPH",
+      "name": "Enphase Energy, Inc.",
+      "time": "",
+      "marketCap": 2605268220,
+      "quarter": "Dec/2026",
+      "epsForecast": -0.02,
+      "estimates": 7,
+      "lastYearEps": 0.33,
       "eps": null,
       "surprise": null
     },
@@ -30356,6 +30395,36 @@
       "date": null,
       "raw": "Earnings announcement* for NDSN:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
       "checked": "2026-12-16T04:58:11.434Z"
+    },
+    "SKYD": {
+      "date": null,
+      "raw": "Earnings announcement* for SKYD:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
+      "checked": "2026-12-16T21:25:20.358Z"
+    },
+    "FINMF": {
+      "date": null,
+      "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
+      "checked": "2026-12-16T21:25:20.358Z"
+    },
+    "PBT": {
+      "date": null,
+      "raw": "Earnings announcement* for PBT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
+      "checked": "2026-12-16T21:25:20.358Z"
+    },
+    "UTZ": {
+      "date": null,
+      "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
+      "checked": "2026-12-16T21:25:20.358Z"
+    },
+    "CHGCF": {
+      "date": null,
+      "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
+      "checked": "2026-12-16T21:25:20.358Z"
+    },
+    "ALKT": {
+      "date": null,
+      "raw": "Earnings announcement* for ALKT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
+      "checked": "2026-12-16T21:25:20.358Z"
     }
   }
 }
