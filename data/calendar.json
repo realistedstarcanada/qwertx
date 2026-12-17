@@ -1,48 +1,6 @@
 {
-  "updatedAt": "2026-12-17T17:08:00.147Z",
+  "updatedAt": "2026-12-17T18:04:49.659Z",
   "econ": [
-    {
-      "id": "1001687260501",
-      "country": "US",
-      "title": "3-Year Note Auction Allotted at High",
-      "date": "2026-12-07T18:00:00.000Z",
-      "period": "Dec. 7, 2026",
-      "actual": 79.26,
-      "forecast": null,
-      "previous": 73.41,
-      "unit": "%",
-      "scale": "",
-      "importance": 0,
-      "source": "Department of the Treasury"
-    },
-    {
-      "id": "1001687260502",
-      "country": "US",
-      "title": "3-Year Note Auction Bid-to-Cover",
-      "date": "2026-12-07T18:00:00.000Z",
-      "period": "Dec. 7, 2026",
-      "actual": 2.74,
-      "forecast": null,
-      "previous": 2.53,
-      "unit": "",
-      "scale": "",
-      "importance": 0,
-      "source": "Department of the Treasury"
-    },
-    {
-      "id": "1001687260504",
-      "country": "US",
-      "title": "3-Year Note Auction Total Accepted",
-      "date": "2026-12-07T18:00:00.000Z",
-      "period": "Dec. 7, 2026",
-      "actual": 58.0001,
-      "forecast": null,
-      "previous": 58,
-      "unit": "$",
-      "scale": "B",
-      "importance": 0,
-      "source": "Department of the Treasury"
-    },
     {
       "id": "1001683751701",
       "country": "US",
@@ -14179,7 +14137,7 @@
       "ticker": "WMT",
       "name": "Walmart Inc.",
       "time": "",
-      "marketCap": 983236410000,
+      "marketCap": 945702830000,
       "quarter": "Oct/2026",
       "epsForecast": 0.64,
       "estimates": 13,
@@ -14192,7 +14150,7 @@
       "ticker": "BABA",
       "name": "Alibaba Group Holding Limited",
       "time": "",
-      "marketCap": 211289227000,
+      "marketCap": 200872542000,
       "quarter": "Sep/2026",
       "epsForecast": 1.56,
       "estimates": 2,
@@ -14205,7 +14163,7 @@
       "ticker": "PDD",
       "name": "PDD Holdings Inc.",
       "time": "",
-      "marketCap": 130269241000,
+      "marketCap": 123166499000,
       "quarter": "Sep/2026",
       "epsForecast": 2.61,
       "estimates": 2,
@@ -14218,7 +14176,7 @@
       "ticker": "INTU",
       "name": "Intuit Inc.",
       "time": "",
-      "marketCap": 73261523000,
+      "marketCap": 71255007000,
       "quarter": "Oct/2026",
       "epsForecast": 2.47,
       "estimates": 9,
@@ -14231,7 +14189,7 @@
       "ticker": "NTES",
       "name": "NetEase, Inc.",
       "time": "",
-      "marketCap": 70347244000,
+      "marketCap": 68337140000,
       "quarter": "Sep/2026",
       "epsForecast": 2.37,
       "estimates": 2,
@@ -14244,7 +14202,7 @@
       "ticker": "ROST",
       "name": "Ross Stores, Inc.",
       "time": "",
-      "marketCap": 60532904000,
+      "marketCap": 62969102000,
       "quarter": "Oct/2026",
       "epsForecast": 1.85,
       "estimates": 7,
@@ -14257,7 +14215,7 @@
       "ticker": "KEYS",
       "name": "Keysight Technologies Inc.",
       "time": "",
-      "marketCap": 50365207000,
+      "marketCap": 53596451000,
       "quarter": "Oct/2026",
       "epsForecast": 3.09,
       "estimates": 2,
@@ -14270,7 +14228,7 @@
       "ticker": "BSP",
       "name": "Bending Spoons S.p.A.",
       "time": "",
-      "marketCap": 29711644700,
+      "marketCap": 29130059800,
       "quarter": "Sep/2026",
       "epsForecast": 0.26,
       "estimates": 2,
@@ -14283,7 +14241,7 @@
       "ticker": "WSM",
       "name": "Williams-Sonoma, Inc.",
       "time": "",
-      "marketCap": 21351886800,
+      "marketCap": 21341351900,
       "quarter": "Oct/2026",
       "epsForecast": 2.18,
       "estimates": 11,
@@ -14296,7 +14254,7 @@
       "ticker": "WMG",
       "name": "Warner Music Group Corp.",
       "time": "",
-      "marketCap": 17732016100,
+      "marketCap": 17426927600,
       "quarter": "Sep/2026",
       "epsForecast": 0.39,
       "estimates": 3,
@@ -14309,7 +14267,7 @@
       "ticker": "FUTU",
       "name": "Futu Holdings Limited",
       "time": "",
-      "marketCap": 12528182300,
+      "marketCap": 12231026700,
       "quarter": "Sep/2026",
       "epsForecast": null,
       "estimates": null,
@@ -14322,7 +14280,7 @@
       "ticker": "GAP",
       "name": "Gap, Inc. (The)",
       "time": "",
-      "marketCap": 7131406800,
+      "marketCap": 6990539800,
       "quarter": "Oct/2026",
       "epsForecast": 0.76,
       "estimates": 6,
@@ -14335,7 +14293,7 @@
       "ticker": "ESE",
       "name": "ESCO Technologies Inc.",
       "time": "",
-      "marketCap": 6906635800,
+      "marketCap": 6839894500,
       "quarter": "Sep/2026",
       "epsForecast": 2.59,
       "estimates": 3,
@@ -14348,7 +14306,7 @@
       "ticker": "VVV",
       "name": "Valvoline Inc.",
       "time": "",
-      "marketCap": 4895630800,
+      "marketCap": 4683831800,
       "quarter": "Sep/2026",
       "epsForecast": 0.42,
       "estimates": 4,
@@ -14361,7 +14319,7 @@
       "ticker": "BULL",
       "name": "Webull Corporation",
       "time": "",
-      "marketCap": 2016704770,
+      "marketCap": 2008594690,
       "quarter": "Sep/2026",
       "epsForecast": 0.05,
       "estimates": 2,
@@ -14374,7 +14332,7 @@
       "ticker": "RERE",
       "name": "ATRenew Inc.",
       "time": "",
-      "marketCap": 890215870,
+      "marketCap": 872674690,
       "quarter": "Sep/2026",
       "epsForecast": 0.1,
       "estimates": 1,
@@ -14387,7 +14345,7 @@
       "ticker": "MATW",
       "name": "Matthews International Corporation",
       "time": "",
-      "marketCap": 637997250,
+      "marketCap": 605535550,
       "quarter": "Sep/2026",
       "epsForecast": 0.27,
       "estimates": 3,
@@ -14712,7 +14670,7 @@
       "ticker": "DE",
       "name": "Deere & Company",
       "time": "",
-      "marketCap": 165040407000,
+      "marketCap": 162856452000,
       "quarter": "Oct/2026",
       "epsForecast": 4.07,
       "estimates": 9,
@@ -14725,7 +14683,7 @@
       "ticker": "LI",
       "name": "Li Auto Inc.",
       "time": "",
-      "marketCap": 11502520300,
+      "marketCap": 11052974100,
       "quarter": "Sep/2026",
       "epsForecast": -0.08,
       "estimates": 1,
@@ -14738,7 +14696,7 @@
       "ticker": "GDS",
       "name": "GDS Holdings Limited",
       "time": "",
-      "marketCap": 2502716420,
+      "marketCap": 2610920190,
       "quarter": "Sep/2026",
       "epsForecast": 1.31,
       "estimates": 1,
@@ -14751,7 +14709,7 @@
       "ticker": "PSNY",
       "name": "Polestar Automotive Holding UK Limited",
       "time": "bmo",
-      "marketCap": 346631072,
+      "marketCap": 377844288,
       "quarter": "Sep/2026",
       "epsForecast": null,
       "estimates": null,
@@ -29632,32 +29590,32 @@
     "SKYD": {
       "date": null,
       "raw": "Earnings announcement* for SKYD:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-16T21:25:20.358Z"
+      "checked": "2026-12-17T18:04:49.659Z"
     },
     "FINMF": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-16T21:25:20.358Z"
+      "checked": "2026-12-17T18:04:49.659Z"
     },
     "PBT": {
       "date": null,
       "raw": "Earnings announcement* for PBT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-16T21:25:20.358Z"
+      "checked": "2026-12-17T18:04:49.659Z"
     },
     "UTZ": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-16T21:25:20.358Z"
+      "checked": "2026-12-17T18:04:49.659Z"
     },
     "CHGCF": {
       "date": null,
       "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
-      "checked": "2026-12-16T21:25:20.358Z"
+      "checked": "2026-12-17T18:04:49.659Z"
     },
     "ALKT": {
       "date": null,
       "raw": "Earnings announcement* for ALKT:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
-      "checked": "2026-12-16T21:25:20.358Z"
+      "checked": "2026-12-17T18:04:49.659Z"
     },
     "LEN": {
       "date": null,
@@ -29668,6 +29626,11 @@
       "date": null,
       "raw": "Earnings announcement* for ABM:  Our vendor, Zacks Investment Research, hasn't provided us with the upcoming earnings report date.",
       "checked": "2026-12-17T01:51:06.525Z"
+    },
+    "SVBT": {
+      "date": null,
+      "raw": "{\"data\":null,\"message\":null,\"status\":{\"rCode\":400,\"bCodeMessage\":[{\"code\":1001,\"errorMessage\":\"Symbol not exists.\"}],\"developerMessage\":null}}",
+      "checked": "2026-12-17T18:04:49.659Z"
     }
   }
 }
