@@ -1,14 +1,12 @@
 {
-  "updatedAt": "2026-12-16T21:01:40.781Z",
+  "updatedAt": "2026-12-17T17:54:48.366Z",
   "since": "2026-04-01",
   "checks": {
     "house": {
-      "at": "2026-12-16T21:01:40.781Z",
+      "at": "2026-12-17T17:54:48.366Z",
       "docs": 3,
-      "complete": 2,
-      "incomplete": [
-        "20038026:79/80"
-      ]
+      "complete": 3,
+      "incomplete": []
     }
   },
   "processed": [
@@ -508,9 +506,116 @@
     "S/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
     "H20038026",
     "H20037978",
-    "H20038054"
+    "H20038054",
+    "H20021826",
+    "H20037968",
+    "H20038024"
   ],
   "trades": [
+    {
+      "id": "H20021826-0",
+      "chamber": "House",
+      "member": "Grace Meng",
+      "bioguide": "M001188",
+      "party": "Democrat",
+      "state": "NY",
+      "district": "06",
+      "filed": "2026-12-16",
+      "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+      "ticker": "GOOGL",
+      "assetType": "ST",
+      "asset": "Alphabet Inc. - Class A Common Stock (GOOGL)",
+      "type": "buy",
+      "partial": false,
+      "date": "2026-11-20",
+      "notified": "2026-11-20",
+      "amount": {
+        "label": "$1,001 – $15,000",
+        "low": 1001,
+        "high": 15000,
+        "mid": 8000.5
+      },
+      "owner": "DC",
+      "company": "Alphabet Inc."
+    },
+    {
+      "id": "H20021826-1",
+      "chamber": "House",
+      "member": "Grace Meng",
+      "bioguide": "M001188",
+      "party": "Democrat",
+      "state": "NY",
+      "district": "06",
+      "filed": "2026-12-16",
+      "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+      "ticker": "GOOGL",
+      "assetType": "ST",
+      "asset": "Alphabet Inc. - Class A Common Stock (GOOGL)",
+      "type": "buy",
+      "partial": false,
+      "date": "2026-11-20",
+      "notified": "2026-11-20",
+      "amount": {
+        "label": "$1,001 – $15,000",
+        "low": 1001,
+        "high": 15000,
+        "mid": 8000.5
+      },
+      "owner": "JT",
+      "company": "Alphabet Inc."
+    },
+    {
+      "id": "H20037968-3",
+      "chamber": "House",
+      "member": "Mark B. Messmer",
+      "bioguide": "M001233",
+      "party": "Republican",
+      "state": "IN",
+      "district": "08",
+      "filed": "2026-12-16",
+      "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf",
+      "ticker": "SVBT",
+      "assetType": "ST",
+      "asset": "SVB&T CORP (SVBT)",
+      "type": "sell",
+      "partial": false,
+      "date": "2026-11-20",
+      "notified": "2026-11-20",
+      "amount": {
+        "label": "$1,001 – $15,000",
+        "low": 1001,
+        "high": 15000,
+        "mid": 8000.5
+      },
+      "owner": "Self"
+    },
+    {
+      "id": "H20021826-2",
+      "chamber": "House",
+      "member": "Grace Meng",
+      "bioguide": "M001188",
+      "party": "Democrat",
+      "state": "NY",
+      "district": "06",
+      "filed": "2026-12-16",
+      "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+      "ticker": "LHX",
+      "assetType": "ST",
+      "asset": "L3Harris Technologies, Inc. Common Stock (LHX)",
+      "type": "sell",
+      "partial": false,
+      "date": "2026-11-16",
+      "notified": "2026-11-16",
+      "amount": {
+        "label": "$1,001 – $15,000",
+        "low": 1001,
+        "high": 15000,
+        "mid": 8000.5
+      },
+      "owner": "SP",
+      "desc": "Custodian UTMA/UGMA account for minor DC ETrade - Joint (Owner: JT) D : Joint custody account for DC over 18 Etrade Brokerage (Owner: SP)",
+      "company": "L3HARRIS TECHNOLOGIES, INC. /DE/"
+    },
     {
       "id": "S8025fb1f-7af2-4781-8bfc-4e6baa319996-1",
       "chamber": "Senate",
