@@ -15,7 +15,7 @@
   "rows": 1372,
   "from": "2026-04-01",
   "to": "2026-04-30",
-  "mapped": 1223,
+  "mapped": 1221,
   "stocks": 1323,
   "untyped": 0,
   "transactions": [
@@ -1508,8 +1508,7 @@
       "lo": 15001,
       "hi": 50000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "AIN"
+      "cls": "stock"
     },
     {
       "no": 118,
@@ -1521,8 +1520,7 @@
       "lo": 1001,
       "hi": 15000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "AIN"
+      "cls": "stock"
     },
     {
       "no": 119,
