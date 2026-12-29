@@ -1,15 +1,12 @@
 {
-  "updatedAt": "2026-12-28T22:24:47.043Z",
+  "updatedAt": "2026-12-29T19:55:53.030Z",
   "since": "2026-04-01",
   "checks": {
     "house": {
-      "at": "2026-12-24T18:43:32.089Z",
-      "docs": 4,
+      "at": "2026-12-29T19:55:53.030Z",
+      "docs": 2,
       "complete": 2,
-      "incomplete": [
-        "20038076:44/48",
-        "20035402:2925/3013"
-      ]
+      "incomplete": []
     }
   },
   "processed": [
@@ -529,9 +526,37 @@
     "H20038106",
     "H20037998",
     "H20038076",
-    "H20035402"
+    "H20035402",
+    "H20038077",
+    "H20038113"
   ],
   "trades": [
+    {
+      "id": "H20038113-0",
+      "chamber": "House",
+      "member": "David J. Taylor",
+      "bioguide": "T000490",
+      "party": "Republican",
+      "state": "OH",
+      "district": "02",
+      "filed": "2026-12-28",
+      "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf",
+      "ticker": "MPC",
+      "assetType": "ST",
+      "asset": "Marathon Petroleum Corporation Common Stock (MPC)",
+      "type": "buy",
+      "partial": false,
+      "date": "2026-12-21",
+      "notified": "2026-12-21",
+      "amount": {
+        "label": "$1,001 – $15,000",
+        "low": 1001,
+        "high": 15000,
+        "mid": 8000.5
+      },
+      "owner": "Self",
+      "company": "Marathon Petroleum Corp"
+    },
     {
       "id": "H20038106-0",
       "chamber": "House",
