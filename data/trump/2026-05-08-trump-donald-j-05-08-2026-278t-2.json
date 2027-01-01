@@ -15,7 +15,7 @@
   "rows": 3621,
   "from": "2026-01-01",
   "to": "2026-04-08",
-  "mapped": 3205,
+  "mapped": 3199,
   "stocks": 3534,
   "untyped": 2,
   "transactions": [
@@ -5800,8 +5800,7 @@
       "lo": 50001,
       "hi": 100000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "MKTX"
+      "cls": "stock"
     },
     {
       "no": 447,
@@ -18825,8 +18824,7 @@
       "lo": 15001,
       "hi": 50000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "MKTX"
+      "cls": "stock"
     },
     {
       "no": 1469,
@@ -18888,8 +18886,7 @@
       "late": true,
       "lo": 15001,
       "hi": 50000,
-      "cls": "stock",
-      "tk": "TWOD"
+      "cls": "stock"
     },
     {
       "no": 1474,
@@ -20200,8 +20197,7 @@
       "lo": 15001,
       "hi": 50000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "TWOD"
+      "cls": "stock"
     },
     {
       "no": 1575,
@@ -37596,8 +37592,7 @@
       "lo": 15001,
       "hi": 50000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "TWOD"
+      "cls": "stock"
     },
     {
       "no": 2925,
@@ -41132,8 +41127,7 @@
       "lo": 15001,
       "hi": 50000,
       "checked": 3,
-      "cls": "stock",
-      "tk": "MKTX"
+      "cls": "stock"
     },
     {
       "no": 3203,

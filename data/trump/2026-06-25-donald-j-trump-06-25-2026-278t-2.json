@@ -15,7 +15,7 @@
   "rows": 1147,
   "from": "2026-05-05",
   "to": "2026-05-29",
-  "mapped": 1008,
+  "mapped": 1007,
   "stocks": 1079,
   "untyped": 0,
   "transactions": [
@@ -5835,8 +5835,7 @@
       "lo": 100001,
       "hi": 250000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "MKTX"
+      "cls": "stock"
     },
     {
       "no": 453,

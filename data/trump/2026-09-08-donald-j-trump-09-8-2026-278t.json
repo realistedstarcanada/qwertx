@@ -15,7 +15,7 @@
   "rows": 1154,
   "from": "2026-07-06",
   "to": "2026-07-31",
-  "mapped": 1023,
+  "mapped": 1020,
   "stocks": 1094,
   "untyped": 0,
   "transactions": [
@@ -3380,8 +3380,7 @@
       "lo": 15001,
       "hi": 50000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "MKTX"
+      "cls": "stock"
     },
     {
       "no": 264,
@@ -6502,8 +6501,7 @@
       "lo": 15001,
       "hi": 50000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "TWOD"
+      "cls": "stock"
     },
     {
       "no": 507,
@@ -7479,8 +7477,7 @@
       "lo": 15001,
       "hi": 50000,
       "checked": 2,
-      "cls": "stock",
-      "tk": "MKTX"
+      "cls": "stock"
     },
     {
       "no": 584,
